@@ -109,7 +109,7 @@ def main():
     e = lambda s: html.escape(s, quote=True)
     body = "".join(f'<item><title>{e(i["title"])}</title><link>{e(i["link"])}</link><guid isPermaLink="false">{e(i["img"])}</guid>'
                    f'<pubDate>{i["date"]}</pubDate><description>{e(i["desc"])}</description>'
-                   f'<enclosure url="{e(i["img"])}" length="0" type="image/jpeg"/><media:content url="{e(i["img"])}" medium="image" type="image/jpeg"/></item>'
+                   f'<enclosure url="{e(i["img"])}" length="{(OUT / i["img"].rsplit("/", 1)[-1]).stat().st_size if (OUT / i["img"].rsplit("/", 1)[-1]).exists() else 0}" type="image/jpeg"/><media:content url="{e(i["img"])}" medium="image" type="image/jpeg"/></item>'
                    for i in state["items"])
     FEED.write_text('<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/"><channel>'
                     f'<title>ReadyKit pins</title><link>{URL}/</link><description>Printables, gift ideas and guides from ReadyKit</description>'
