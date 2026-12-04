@@ -1,0 +1,54 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Edit your Love Coupon Book | ReadyKit</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,600&family=Dancing+Script:wght@600&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff5f7;--ink:#3b1020;--acc:#c8325b;--soft:#f9d6df;--paper:#fff}
+body.t-blush{--bg:#fff5f7;--ink:#3b1020;--acc:#c8325b;--soft:#f9d6df}
+body.t-noir{--bg:#f4f1ec;--ink:#1d1a17;--acc:#b8893b;--soft:#ece3d3}
+body.t-sage{--bg:#f2f6f1;--ink:#203527;--acc:#5f8a63;--soft:#dde9dc}
+*{box-sizing:border-box}body{margin:0;font:16px/1.5 Figtree,system-ui,sans-serif;color:var(--ink);background:#eceaf0}
+.bar{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid #e5e2ea;padding:12px 18px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+.bar b{font:700 18px Figtree}.bar .opts{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.bar input{font:inherit;padding:8px 10px;border:1px solid #d9d4e0;border-radius:10px;width:150px}
+.bar button{font:600 15px Figtree;border:0;border-radius:999px;padding:10px 16px;cursor:pointer;background:#efeaf3;color:#2b2233}
+.bar button.go{background:#c8325b;color:#fff}.bar button[aria-pressed=true]{outline:2px solid #2b2233}
+.help{max-width:900px;margin:16px auto 0;padding:0 18px;color:#5b5466;font-size:15px}
+.sheet{width:8.5in;min-height:11in;margin:18px auto;background:var(--paper);padding:.35in;display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:2.4in;gap:.2in;align-content:start;box-shadow:0 6px 24px rgba(0,0,0,.1)}
+.cover{grid-column:1/-1;grid-row:span 1;background:var(--bg);border-radius:18px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;border:2px solid var(--soft)}
+.cover h1{font:700 44px/1.05 "Playfair Display",serif;margin:6px 0}.cover .script{font:600 34px "Dancing Script",cursive;color:var(--acc)}
+.cover .names{margin-top:10px;font-size:18px;letter-spacing:.04em}
+.cp{position:relative;background:var(--bg);border:2px dashed var(--acc);border-radius:16px;padding:22px 22px 18px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden}
+.cp::before{content:"";position:absolute;right:-30px;top:-30px;width:110px;height:110px;border-radius:50%;background:var(--soft)}
+.cp .lbl{position:relative;font:700 12px Figtree;letter-spacing:.18em;text-transform:uppercase;color:var(--acc)}
+.cp h2{position:relative;font:700 26px/1.12 "Playfair Display",serif;margin:8px 0 6px}
+.cp p{margin:0;font-size:14.5px;color:color-mix(in srgb,var(--ink) 80%,white)}
+.cp .ft{display:flex;justify-content:space-between;font-size:12px;border-top:1px solid var(--soft);padding-top:8px;margin-top:10px}
+[contenteditable]{outline:none;border-radius:6px}[contenteditable]:hover{background:rgba(200,50,91,.08)}[contenteditable]:focus{background:rgba(200,50,91,.14)}
+.heart{width:22px;height:20px;display:inline-block;background:var(--acc);clip-path:path("M11 19 C-6 8 2 -3 11 4 C20 -3 28 8 11 19Z")}
+@media(max-width:900px){.sheet{transform-origin:top left;width:auto;min-height:0;margin:12px;grid-auto-rows:auto;padding:16px}.cp{min-height:220px}}
+@page{size:letter;margin:0}
+@media print{body{background:#fff}.bar,.help{display:none}.sheet{margin:0;box-shadow:none;page-break-after:always;width:8.5in;height:11in}[contenteditable]:hover,[contenteditable]:focus{background:none}}
+</style></head><body class="t-blush">
+<div class="bar"><b>Love Coupon Book · 18 coupons</b>
+<div class="opts"><input id="from" placeholder="From (your name)" value="Alex"><input id="to" placeholder="To (their name)" value="Sam">
+<button type="button" data-t="t-blush" aria-pressed="true">Blush</button><button type="button" data-t="t-noir" aria-pressed="false">Gold</button><button type="button" data-t="t-sage" aria-pressed="false">Sage</button>
+<button type="button" class="go" id="print">Print / Save PDF</button></div></div>
+<p class="help">Click any text to change it. Type your names above, pick a colour, then press <b>Print / Save PDF</b>. Choose "Save as PDF" to keep a copy, or print on card stock and cut along the dashed lines.</p>
+<div id="book"></div>
+<script>
+{
+const C=[["Breakfast in Bed","Your favourite breakfast, served with coffee and zero rush."],["Movie Night, Your Pick","You choose the film and the snacks. I promise no complaining."],["One Long Hug","Redeemable anytime, anywhere, for as long as you need."],["A Date I Plan","An evening out, planned from start to finish by me."],["Chore-Free Day","I take care of the dishes, laundry and everything on the list."],["Back Massage","Thirty minutes, candles optional, phone off."],["Yes Day","For one afternoon, the answer to your plans is yes."],["Dinner I Cook","Your favourite meal, made by me, with dessert."],["Win One Argument","Use this to be right, no questions asked."],["Sleep In","You sleep as long as you like. I handle the morning."],["Picnic Date","A blanket, good food and an afternoon outside together."],["Coffee Date","Your order, my treat, and an hour of just us."],["Road Trip","Pick a place within a day's drive. I will handle the rest."],["Dessert of Your Choice","Any sweet thing you want, delivered to you."],["Unlimited Cuddles","Valid on the couch, in bed, anywhere you like."],["Phone-Free Evening","Just the two of us, no screens until morning."],["Stargazing Night","Blankets, hot drinks and the night sky, just us two."],["Wild Card","Write your own wish here. I will make it happen."]];
+const book=document.getElementById('book');
+const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let h='<section class="sheet"><div class="cover"><span class="heart"></span><div class="script" contenteditable="true">for my Valentine</div><h1 contenteditable="true">Love Coupon Book</h1><div class="names">From <b class="nf"></b> to <b class="nt"></b></div></div>';
+C.forEach((c,i)=>{ if(i===6||i===14) h+='</section><section class="sheet">';
+ h+=`<div class="cp"><span class="lbl">Love coupon · No. ${String(i+1).padStart(2,'0')}</span><div><h2 contenteditable="true">${esc(c[0])}</h2><p contenteditable="true">${esc(c[1])}</p></div><div class="ft"><span>To: <b class="nt"></b></span><span>From: <b class="nf"></b></span></div></div>`;});
+book.innerHTML=h+'</section>';
+const f=document.getElementById('from'),t=document.getElementById('to');
+const sync=()=>{document.querySelectorAll('.nf').forEach(e=>e.textContent=f.value);document.querySelectorAll('.nt').forEach(e=>e.textContent=t.value)};
+f.addEventListener('input',sync);t.addEventListener('input',sync);sync();
+document.querySelectorAll('[data-t]').forEach(b=>b.addEventListener('click',()=>{document.body.className=b.dataset.t;document.querySelectorAll('[data-t]').forEach(x=>x.setAttribute('aria-pressed',x===b))}));
+document.getElementById('print').addEventListener('click',()=>window.print());
+}
+</script></body></html>
