@@ -1,0 +1,90 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Edit your Galentine's Games | ReadyKit</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&family=Dancing+Script:wght@600&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+body.t-pink{--bg:#fff1f4;--ink:#4a1426;--acc:#e0457b;--soft:#fbd3df;--paper:#fff}
+body.t-red{--bg:#fff4f1;--ink:#3d0c11;--acc:#c1121f;--soft:#f6cfc9;--paper:#fff}
+body.t-lilac{--bg:#f6f1ff;--ink:#2f1d4d;--acc:#8a5cf6;--soft:#e3d8fb;--paper:#fff}
+*{box-sizing:border-box}body{margin:0;font:16px/1.5 Figtree,system-ui,sans-serif;background:#ecebf0;color:#222}
+.bar{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid #e3e3ea;padding:12px 18px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+.bar b{font:700 18px Figtree}.bar .o{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.bar input,.bar select{font:inherit;padding:8px 10px;border:1px solid #d6d6e0;border-radius:10px;width:160px}
+.bar button{font:600 15px Figtree;border:0;border-radius:999px;padding:10px 16px;cursor:pointer;background:#efeff5}
+.bar button.go{background:#e0457b;color:#fff}.bar button[aria-pressed=true]{outline:2px solid #222}
+.help{max-width:900px;margin:16px auto 0;padding:0 18px;color:#555;font-size:15px}
+.sheet{width:8.5in;height:11in;margin:18px auto;background:var(--paper);padding:.45in;box-shadow:0 6px 24px rgba(0,0,0,.12);position:relative;overflow:hidden;color:var(--ink)}
+.frame{position:absolute;inset:.22in;border:1.5px solid var(--soft);border-radius:18px;pointer-events:none}
+.hd{text-align:center;margin-bottom:14px;position:relative}.hd .sc{font:600 30px "Dancing Script",cursive;color:var(--acc)}
+.hd h2{font:700 40px/1.05 "Playfair Display",serif;margin:2px 0 4px}.hd p{margin:0;font-size:14px;opacity:.8}
+.hd .party{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--acc);margin-top:6px}
+[contenteditable]{outline:none;border-radius:6px}[contenteditable]:hover{background:rgba(224,69,123,.1)}
+.bingo{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.bingo div{aspect-ratio:1;background:var(--bg);border:1.5px solid var(--soft);border-radius:12px;display:flex;flex-direction:column;justify-content:space-between;padding:10px;font-size:13.5px;line-height:1.3}
+.bingo div span{border-bottom:1px solid var(--soft);height:18px;font-size:10px;opacity:.6}
+.list{counter-reset:q;margin:0;padding:0;list-style:none}
+.list li{counter-increment:q;display:grid;grid-template-columns:34px 1fr;gap:10px;align-items:center;padding:9px 0;border-bottom:1px dashed var(--soft);font-size:15.5px}
+.list li::before{content:counter(q);width:30px;height:30px;border-radius:50%;background:var(--acc);color:#fff;font:700 14px Figtree;display:flex;align-items:center;justify-content:center}
+.list li .ln{display:block;border-bottom:1px solid var(--soft);height:20px;margin-top:4px}
+.tot{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.tot div{display:grid;grid-template-columns:1fr 30px 1fr;align-items:center;background:var(--bg);border-radius:14px;padding:22px 12px;font:600 19px Figtree;text-align:center}.tot{gap:12px}
+.tot div i{font:italic 700 14px "Playfair Display";color:var(--acc)}
+.cards{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px}
+.cards div{height:2.05in;background:var(--bg);border:1.5px dashed var(--acc);border-radius:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:12px}
+.cards div small{font:700 10px Figtree;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.cards div b{font:700 19px/1.15 "Playfair Display",serif;margin-top:6px}
+.cards div span{margin-top:12px;width:80%;border-bottom:1px solid var(--soft);height:16px}
+.scat{width:100%;border-collapse:separate;border-spacing:6px}.scat th{font:700 13px Figtree;color:var(--acc);text-align:left}
+.scat td{background:var(--bg);border-radius:10px;height:.5in;padding:0 10px;font-size:14.5px}
+.scat td.l{width:2.6in;font-weight:600}
+.big{display:flex;align-items:center;justify-content:center;gap:18px;margin:6px 0 14px}.big b{font:700 64px "Playfair Display";color:var(--acc);border:2px solid var(--soft);border-radius:16px;width:1.1in;text-align:center}
+.inv{position:absolute;inset:.45in;background:var(--bg);border-radius:22px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:.5in}
+.inv .sc{font:600 46px "Dancing Script",cursive;color:var(--acc)}.inv h1{font:700 64px/1 "Playfair Display",serif;margin:8px 0 18px}
+.inv .d{font-size:18px;letter-spacing:.2em;text-transform:uppercase;margin:6px 0}.inv .p{font-size:20px;margin-top:20px;max-width:5in}
+.aw{display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:4.6in;gap:.2in}
+.aw div{background:var(--bg);border-radius:18px;border:2px solid var(--soft);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:20px;position:relative}
+.aw div::before{content:"";position:absolute;inset:10px;border:1.5px dashed var(--acc);border-radius:12px;opacity:.6}
+.aw small{font:700 11px Figtree;letter-spacing:.25em;text-transform:uppercase;color:var(--acc)}.aw b{font:700 32px/1.1 "Playfair Display";margin:10px 0}.aw span{width:70%;border-bottom:1px solid var(--ink);height:26px;margin-top:14px;font:600 22px "Dancing Script"}
+@page{size:letter;margin:0}
+@media print{body{background:#fff}.bar,.help{display:none}.sheet{margin:0;box-shadow:none;page-break-after:always}[contenteditable]:hover{background:none}}
+@media screen and (max-width:900px){.sheet{width:auto;height:auto;margin:10px}.inv{position:relative;inset:auto}}
+</style></head><body class="t-pink">
+<div class="bar"><b>Galentine's Party Games · 8 games</b><div class="o">
+<input id="host" value="Sophie" placeholder="Host name" aria-label="Host name"><input id="date" value="Friday, February 13" placeholder="Party date" aria-label="Party date">
+<button type="button" data-t="t-pink" aria-pressed="true">Pink</button><button type="button" data-t="t-red" aria-pressed="false">Red</button><button type="button" data-t="t-lilac" aria-pressed="false">Lilac</button>
+<select id="size" aria-label="Paper size"><option value="letter">US Letter</option><option value="a4">A4</option></select>
+<button type="button" class="go" id="print">Print / Save PDF</button></div></div>
+<p class="help">Type the host name and party date above, click any text to change it, pick a colour, then press <b>Print / Save PDF</b>. Print one game sheet per guest.</p>
+<div id="kit"></div>
+<script>
+{
+const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const ce=s=>`<span contenteditable="true">${esc(s)}</span>`;
+const HD=(t,p)=>`<div class="frame"></div><div class="hd"><div class="sc">Galentine's</div><h2 contenteditable="true">${esc(t)}</h2><p contenteditable="true">${esc(p)}</p><div class="party"><span class="host"></span>'s party · <span class="pdate"></span></div></div>`;
+const S=x=>`<section class="sheet">${x}</section>`;
+let h='';
+h+=S(`<div class="inv"><div class="frame" style="inset:14px;border-color:var(--acc);opacity:.5"></div><svg viewBox="0 0 24 24" style="width:90px;height:90px;fill:var(--acc)"><path d="M12 21s-7.5-4.6-9.5-9.4C1 8 3.4 4.5 7 4.5c2 0 3.6 1.1 5 2.8 1.4-1.7 3-2.8 5-2.8 3.6 0 6 3.5 4.5 7.1C19.5 16.4 12 21 12 21z"/></svg><div class="sc">you're invited to</div><h1 contenteditable="true">Galentine's Night</h1><div class="d">hosted by <b class="host"></b></div><div class="d pdate"></div><div class="d" contenteditable="true">7 PM · at my place</div><p class="p" contenteditable="true">Snacks, games, pink drinks and my favourite people. Come in your coziest outfit!</p><p class="d" contenteditable="true" style="margin-top:24px;font-size:13px">RSVP by February 10</p></div>`);
+const B=["has been friends with the host the longest","loves a rom-com","has a pet","was born in winter","can cook a great pasta","has been to another country this year","is wearing pink","knows a dance trend","drinks coffee every morning","has a sister","has a hidden talent","loves to sing in the car","has read a book this month","is the funniest in the group","plans every trip","has a matching friend tattoo or bracelet"];
+h+=S(HD('Friendship Bingo','Find a friend who matches each square and write her name. First to fill a row wins!')+`<div class="bingo">${B.map(b=>`<div>Find a friend who ${ce(b)}<span>name</span></div>`).join('')}</div>`);
+const Q=["Where did we first meet?","What is her go-to coffee order?","What is her favourite movie?","What would she order at a restaurant?","What is her dream holiday destination?","What is her hidden talent?","Which song is she guaranteed to sing?","What is her favourite snack?","What is her biggest pet peeve?","Who was her first celebrity crush?","What is her favourite colour?","What would she save in a fire?"];
+h+=S(HD('How Well Do You Know the Host?','Answer each question. The host reads the answers, one point for each correct one.')+`<ol class="list">${Q.map(q=>`<li><div>${ce(q)}<span class="ln"></span></div></li>`).join('')}</ol>`);
+const T=[["Coffee","Tea"],["Beach","Mountains"],["Rom-com","Thriller"],["Sweet","Salty"],["Night in","Night out"],["Texting","Calling"],["Pizza","Sushi"],["Sunrise","Sunset"],["Heels","Sneakers"],["Pink","Red"],["Brunch","Dinner"],["Book","Movie"],["Dogs","Cats"],["Plan it","Wing it"]];
+h+=S(HD('This or That','Circle your pick, then compare with your friends. Matching answers get a high five.')+`<div class="tot">${T.map(([a,b])=>`<div>${ce(a)}<i>or</i>${ce(b)}</div>`).join('')}</div>`);
+const W=["Would you rather have breakfast in bed or dinner out?","Would you rather only watch rom-coms or only listen to love songs for a year?","Would you rather receive flowers or chocolate?","Would you rather plan the perfect date or be surprised?","Would you rather go on a road trip or a city break with your besties?","Would you rather have a spa day or a dance night?","Would you rather write a love letter or receive one?","Would you rather relive your best birthday or your best holiday?","Would you rather have a matching outfit day or a matching tattoo?","Would you rather be the best cook or the best dancer in the group?","Would you rather have a movie marathon or a game night?","Would you rather travel back to your teens or ahead ten years?"];
+h+=S(HD('Would You Rather','Take turns reading a question out loud. Everyone answers and explains why.')+`<ol class="list">${W.map(q=>`<li><div>${ce(q)}</div></li>`).join('')}</ol>`);
+const M=["Most likely to cry at a movie","Most likely to plan the next trip","Most likely to be late","Most likely to text back instantly","Most likely to become famous","Most likely to adopt five cats","Most likely to start a dance party","Most likely to forget her keys","Most likely to give the best advice","Most likely to try every dessert","Most likely to win a karaoke battle","Most likely to remember every birthday"];
+h+=S(HD('Who\'s Most Likely To?','Cut out the cards. Read one aloud and everyone points to a friend on three!')+`<div class="cards">${M.map(m=>`<div><small>Galentine's</small><b contenteditable="true">${esc(m)}</b><span></span></div>`).join('')}</div>`);
+const C=["A romantic movie","A sweet treat","Something pink","A love song","A date idea","A flower","A gift idea","A place to travel","A girl's name","Something you wear"];
+h+=S(HD('Galentine\'s Categories','The host picks a letter. You have two minutes to fill every row. Unique answers score a point.')+`<div class="big">Letter: <b contenteditable="true">L</b></div><table class="scat">${C.map(c=>`<tr><td class="l" contenteditable="true">${esc(c)}</td><td></td></tr>`).join('')}</table>`);
+h+=S(HD('Two Truths and a Lie','Write two true facts and one lie about yourself. Friends guess which one is the lie!')+`<ol class="list">${[1,2,3].map(()=>`<li><div>&nbsp;<span class="ln"></span><span class="ln"></span></div></li>`).join('')}</ol><div class="hd" style="margin-top:28px"><h2 style="font-size:28px">Guess sheet</h2></div><ol class="list">${Array.from({length:5},()=>`<li><div>Friend: <span class="ln"></span> The lie was #</div></li>`).join('')}</ol>`);
+const A=["Best Hugger","Queen of Advice","Funniest Friend","Best Dressed","Most Thoughtful","Party Starter","Snack Queen","Ride or Die"];
+for(let p=0;p<2;p++) h+=S(`<div class="aw">${A.slice(p*4,p*4+4).map(a=>`<div><small>Galentine's Award</small><b contenteditable="true">${esc(a)}</b><small style="letter-spacing:.1em">awarded to</small><span contenteditable="true"></span></div>`).join('')}</div>`);
+document.getElementById('kit').innerHTML=h;
+const host=document.getElementById('host'),dt=document.getElementById('date');
+const sync=()=>{document.querySelectorAll('.host').forEach(e=>e.textContent=host.value);document.querySelectorAll('.pdate').forEach(e=>e.textContent=dt.value)};
+host.addEventListener('input',sync);dt.addEventListener('input',sync);sync();
+document.querySelectorAll('[data-t]').forEach(b=>b.addEventListener('click',()=>{document.body.className=b.dataset.t;document.querySelectorAll('[data-t]').forEach(x=>x.setAttribute('aria-pressed',x===b))}));
+const ps=document.createElement('style');document.head.appendChild(ps);document.getElementById('size').addEventListener('change',e=>{ps.textContent=e.target.value==='a4'?'@page{size:A4;margin:0}@media print{.sheet{width:210mm;height:297mm}}':''});
+document.getElementById('print').addEventListener('click',()=>window.print());
+}
+</script></body></html>
