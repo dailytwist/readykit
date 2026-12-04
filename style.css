@@ -211,3 +211,8 @@ body.xmas header.top{border-bottom:3px solid #c8102e}
 
 .btn-alt{background:#fff;color:#1f2a44;border:2px solid #1f2a44;margin-left:6px}
 .btn-alt:hover{background:#1f2a44;color:#fff}
+
+/* header fits small phones with the Gift Shop link */
+nav a{white-space:nowrap}
+@media(max-width:460px){header.top .logo span{font-size:18px}nav{gap:2px}nav a{padding:7px 8px;font-size:14px}}
+@media(max-width:370px){header.top .logo span{display:none}}
