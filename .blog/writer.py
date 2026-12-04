@@ -78,7 +78,12 @@ def main():
     if not todo:
         print("All topics written. Add new ones to .blog/topics.json")
         return
-    t = todo[0]
+    for t in todo[:3]:
+        if write(t): return
+    print("::error::could not get a good article today"); sys.exit(1)
+
+
+def write(t):
     page = (ROOT / f"{t['product']}.html").read_text()
     pname = re.sub(r"<[^>]+>", "", re.search(r"<h1>(.*?)</h1>", page, re.S).group(1))
     inside = re.findall(r"<li>(.*?)</li>", page.split("What's inside", 1)[-1].split("</ul>", 1)[0])
@@ -90,6 +95,7 @@ Rules:
 - Answer the search question fully in the article itself; the reader must not need to buy anything to benefit.
 - Mention the ReadyKit product "{pname}" naturally at most twice, only where it truly helps (it contains: {"; ".join(inside[:7])}). No hard selling.
 - No made-up statistics, studies, quotes, prices of other brands or testimonials. No promises of income, savings amounts, weight loss or health results. No medical, legal or tax advice beyond general tips.
+- Never use these words or patterns: "guarantee", "guaranteed", "get rich", "passive income", "cure", "doctor recommended", weight-loss amounts, or dollar amounts followed by "per month"/"a day".
 - For religious topics, be respectful and general; tell readers to follow their local mosque or scholars for rulings and dates.
 - Use only these HTML tags inside "html": <p>, <ul>, <ol>, <li>, <strong>, <em>.
 
@@ -109,15 +115,17 @@ Return JSON exactly like:
         n = words(p); full = json.dumps(p)
         if n >= 800 and len(p["sections"]) >= 4 and not BANNED.search(full):
             break
-        print(f"  rejected draft ({n} words, banned={bool(BANNED.search(full))}), trying again")
+        hit = BANNED.search(full)
+        print(f"  rejected draft ({n} words, banned={hit.group(0) if hit else None}), trying again")
     else:
-        print("::error::could not get a good article today"); sys.exit(1)
+        print(f"  skipping topic for today: {t['kw']}"); return False
     slug = slugify(p["title"])
     if (ROOT / f"{slug}.html").exists():
         slug = slugify(t["kw"])
     p.update(kw=t["kw"], product=t["product"], slug=slug, date=dt.date.today().isoformat(), model=model)
     (POSTS / f"{slug}.json").write_text(json.dumps(p, ensure_ascii=False, indent=1))
     print(f"wrote {slug} ({words(p)} words, {model})")
+    return True
 
 
 if __name__ == "__main__":
