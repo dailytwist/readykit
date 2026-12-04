@@ -65,7 +65,7 @@ def words(p):
     return len(re.sub(r"<[^>]+>", " ", txt).split())
 
 
-BANNED = re.compile(r"guarantee|get rich|passive income|cure|lose \d+ ?(?:kg|lbs|pounds)|doctor recommended|\$\d{3,}[^.]{0,30}(?:per|a) (?:month|day)", re.I)
+BANNED = re.compile(r"\b(?:guarantee[sd]?|get rich|passive income|cures?|cured|doctor recommended)\b|lose \d+ ?(?:kg|lbs|pounds)|\$\d{3,}[^.]{0,30}(?:per|a) (?:month|day)", re.I)
 
 
 def main():
