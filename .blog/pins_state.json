@@ -10,9 +10,49 @@
   "https://readykitshop.com/gift-shop.html#amazon|img/books/xmas100.jpg|Stocking stuffer idea",
   "https://readykitshop.com/christmas-family-games-printable.html|img/xfam.jpg|Instant download",
   "https://readykitshop.com/2027-planner-printable.html|img/planner.jpg|Printable you can use today",
-  "https://readykitshop.com/2027-planner-bundle-printable.html|img/mega-1.jpg|Print it tonight"
+  "https://readykitshop.com/2027-planner-bundle-printable.html|img/mega-1.jpg|Print it tonight",
+  "https://readykitshop.com/budget-expense-tracker-spreadsheet.html|img/budget.jpg|Print it tonight",
+  "https://readykitshop.com/small-business-inventory-pricing-spreadsheet.html|img/shop.jpg|Instant download",
+  "https://readykitshop.com/printable-christmas-gift-tags.html|img/tags.jpg|Print it tonight",
+  "https://readykitshop.com/adhd-planner-printable.html|img/adhd.jpg|Save for later",
+  "https://readykitshop.com/how-to-use-a-digital-planner-in-goodnotes.html|img/planner.jpg|Read this first"
  ],
  "items": [
+  {
+   "title": "How to use a digital planner in GoodNotes (step by step)",
+   "link": "https://readykitshop.com/how-to-use-a-digital-planner-in-goodnotes.html",
+   "img": "https://readykitshop.com/pins/feed/20261206-4-how-to-use-a-digital-planner-in-goodnote.jpg",
+   "desc": "Learn how to import a PDF digital planner into GoodNotes, use the clickable tabs, write, add stickers and keep it tidy all year. Simple steps for beginners. Free step-by-step guide from ReadyKit.",
+   "date": "Sun, 06 Dec 2026 17:24:11 +0000"
+  },
+  {
+   "title": "ADHD-Friendly Focus Planner",
+   "link": "https://readykitshop.com/adhd-planner-printable.html",
+   "img": "https://readykitshop.com/pins/feed/20261206-3-adhd-friendly-focus-planner.jpg",
+   "desc": "A simple, ADHD-friendly undated planner: brain dump, simple and time-blocked daily pages, weekly reset, habit tracker, dopamine menu, task breakdown and focus sessions. Instant download, print at home in US Letter or A4.",
+   "date": "Sun, 06 Dec 2026 17:25:11 +0000"
+  },
+  {
+   "title": "Christmas Gift Tags",
+   "link": "https://readykitshop.com/printable-christmas-gift-tags.html",
+   "img": "https://readykitshop.com/pins/feed/20261206-2-christmas-gift-tags.jpg",
+   "desc": "32 printable Christmas gift tags in 4 styles with To/From lines. Print on cardstock, cut and wrap tonight. Instant download, print at home in US Letter or A4.",
+   "date": "Sun, 06 Dec 2026 17:26:11 +0000"
+  },
+  {
+   "title": "Small Shop Business Kit",
+   "link": "https://readykitshop.com/small-business-inventory-pricing-spreadsheet.html",
+   "img": "https://readykitshop.com/pins/feed/20261206-1-small-shop-business-kit.jpg",
+   "desc": "Stock levels, a pricing calculator, sales log, customers and a profit dashboard \u2014 one file to run your shop. Instant download, print at home in US Letter or A4.",
+   "date": "Sun, 06 Dec 2026 17:27:11 +0000"
+  },
+  {
+   "title": "Budget & Expense Tracker",
+   "link": "https://readykitshop.com/budget-expense-tracker-spreadsheet.html",
+   "img": "https://readykitshop.com/pins/feed/20261206-0-budget-expense-tracker.jpg",
+   "desc": "Type what you earn and spend \u2014 the dashboard does the maths: monthly totals, budget vs. actual, charts, savings goals and a debt payoff tracker. Instant download, print at home in US Letter or A4.",
+   "date": "Sun, 06 Dec 2026 17:28:11 +0000"
+  },
   {
    "title": "2027 Fresh Start Mega Bundle",
    "link": "https://readykitshop.com/2027-planner-bundle-printable.html",
