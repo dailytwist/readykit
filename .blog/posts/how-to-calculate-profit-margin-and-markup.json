@@ -1,0 +1,58 @@
+{
+ "title": "How to Calculate Profit Margin and Markup",
+ "description": "Learn the simple formulas to calculate profit margin and markup with real examples. Price your products with confidence and protect your business profits.",
+ "intro": "<p>When you set prices for your products, knowing the difference between profit margin and markup is one of the most critical skills you can build. While both metrics measure the relationship between your costs and your selling price, they look at that relationship from completely different perspectives. Confusing the two is an easy mistake to make, but it can lead to setting prices too low and wondering why your bank balance is not growing.</p><p>In short: <strong>markup</strong> shows how much you add to your product cost to reach a retail price, while <strong>profit margin</strong> shows how much of your final sale price you actually keep as profit. In this guide, we will break down both formulas with simple, step-by-step numbers so you can price your items with complete clarity.</p>",
+ "sections": [
+  {
+   "h2": "Margin vs. Markup: The Core Difference",
+   "html": "<p>To understand both terms, start with three basic numbers: your cost of goods sold, your selling price, and your gross profit. Gross profit is simply the selling price minus the cost to create or buy the item.</p><p>Here is where margin and markup go their separate ways:</p><ul><li><strong>Profit Margin</strong> expresses your gross profit as a percentage of the <em>selling price</em>. It answers: <em>\"For every dollar a customer hands me, how many cents do I keep after covering the product cost?\"</em></li><li><strong>Markup</strong> expresses your gross profit as a percentage of the <em>cost</em>. It answers: <em>\"What percentage did I add on top of my raw cost to determine the final sticker price?\"</em></li></ul><p>Because cost is almost always lower than selling price, your markup percentage on any item will always be higher than its profit margin percentage. Remembering that single rule will help you spot pricing errors before they reach your shop shelves.</p>"
+  },
+  {
+   "h2": "How to Calculate Markup (With a Clear Example)",
+   "html": "<p>Markup tells you how much to mark up your base cost so that you cover your production expenses and leave room for earnings. It is widely used by retailers, wholesalers, and makers when creating a price tag from scratch.</p><p>Here is the standard formula for calculating markup percentage:</p><p><strong>Markup Percentage = ((Selling Price - Cost) / Cost) * 100</strong></p><p>You can also express it as: <strong>(Gross Profit / Cost) * 100</strong>.</p><p>Let us walk through a practical example. Imagine you handcraft scented ceramic candles:</p><ol><li>Your total cost for wax, fragrance oil, wick, jar, and label comes to $10.00.</li><li>You decide to sell the candle for $25.00 in your store.</li><li>First, find your profit: $25.00 - $10.00 = $15.00.</li><li>Next, divide that profit by your initial cost: $15.00 / $10.00 = 1.50.</li><li>Finally, multiply by 100 to get a percentage: 1.50 * 100 = <strong>150% markup</strong>.</li></ol><p>If you already know your cost and the markup you want to apply, calculating the target selling price is just as simple: <strong>Selling Price = Cost * (1 + (Markup / 100))</strong>. For a $10.00 cost with a 150% markup, you calculate $10.00 * (1 + 1.50), which gives you your $25.00 retail price.</p>"
+  },
+  {
+   "h2": "How to Calculate Profit Margin (With a Clear Example)",
+   "html": "<p>Profit margin looks at the transaction from the financial finish line. Bookkeepers, accountants, and investors almost always look at profit margin because it reveals the share of your overall revenue that remains after direct expenses.</p><p>Here is the standard formula for gross profit margin:</p><p><strong>Profit Margin = ((Selling Price - Cost) / Selling Price) * 100</strong></p><p>You can also express it as: <strong>(Gross Profit / Selling Price) * 100</strong>.</p><p>Using the same handmade candle example:</p><ol><li>Your production cost is $10.00.</li><li>Your retail selling price is $25.00.</li><li>Your gross profit remains $15.00 ($25.00 - $10.00).</li><li>Now, divide your profit by the <em>selling price</em> instead of the cost: $15.00 / $25.00 = 0.60.</li><li>Multiply by 100 to find the percentage: 0.60 * 100 = <strong>60% profit margin</strong>.</li></ol><p>This means that for every dollar taken at the till for this candle, 60 cents is gross profit, and 40 cents goes directly toward covering the materials used to make it.</p>"
+  },
+  {
+   "h2": "The Costly Mistake: Why Confusing Them Hurts Your Business",
+   "html": "<p>The biggest trap for new business owners is assuming that a 40% markup gives you a 40% profit margin. It does not, and that mistake can quickly lead to underpricing your work.</p><p>Let us see what happens when the two get mixed up. Suppose you purchase a wholesale ceramic vase for $50.00. You decide that you want a 40% margin on the item to cover your overhead and stay profitable.</p><p>If you mistakenly apply a 40% <em>markup</em> instead:</p><ul><li>$50.00 * 1.40 = $70.00 selling price.</li><li>Your profit in dollars is $20.00 ($70.00 - $50.00).</li><li>Your actual profit margin is $20.00 / $70.00 = <strong>28.6%</strong>.</li></ul><p>Instead of the 40% margin you intended to earn, you are left with less than 29%. If your shop has overhead expenses like rent, marketing, or packing materials that account for 30% of sales, this pricing error means you are operating at a loss on that item.</p><p>To get a genuine 40% profit margin on a $50.00 item, you need a different formula: <strong>Selling Price = Cost / (1 - (Desired Margin / 100))</strong>.</p><p>In this case: $50.00 / (1 - 0.40) = $50.00 / 0.60 = <strong>$83.33</strong>. The difference between $70.00 and $83.33 is substantial, and across hundreds of orders, it makes all the difference to your bottom line.</p>"
+  },
+  {
+   "h2": "How to Convert Between Margin and Markup",
+   "html": "<p>Because suppliers talk in markups while accounting reports talk in margins, being able to convert between the two on the fly is very useful. Here are the conversion formulas you can write down in your notebook:</p><ul><li><strong>To turn Margin into Markup:</strong> Markup = Margin / (1 - Margin)</li><li><strong>To turn Markup into Margin:</strong> Margin = Markup / (1 + Markup)</li></ul><p><em>Note: Use decimals for these formulas (for example, use 0.25 for 25%).</em></p><p>Here is a quick reference table of common equivalents to keep in mind:</p><ul><li>15% Markup = 13.0% Margin</li><li>25% Markup = 20.0% Margin</li><li>33.3% Markup = 25.0% Margin</li><li>50% Markup = 33.3% Margin</li><li>100% Markup (often called \"keystone pricing\") = 50.0% Margin</li><li>200% Markup = 66.7% Margin</li><li>300% Markup = 75.0% Margin</li></ul><p>Notice that to reach a 50% margin, you need a 100% markup (doubling your cost). To reach an 80% margin, you would need a 400% markup.</p>"
+  },
+  {
+   "h2": "Factoring in Payment Fees, Packaging, and Overhead",
+   "html": "<p>Calculating base markup and margin is a great foundation, but your unit cost rarely stops at raw materials or wholesale purchase price. Real-world sales include variable expenses that chip away at your numbers before the money reaches your pocket.</p><p>When calculating your true cost per item, make sure you include:</p><ul><li><strong>Packaging materials:</strong> Boxes, bubble wrap, tissue paper, thank-you cards, and stickers.</li><li><strong>Payment processing fees:</strong> Credit card processors and online checkout services usually take a percentage plus a fixed fee per transaction.</li><li><strong>Marketplace listing and commission fees:</strong> If you sell on platforms like Etsy, Amazon, or eBay, each sale carries commission deductions.</li><li><strong>Inbound shipping:</strong> The postage you paid to receive your raw supplies or wholesale stock.</li></ul><p>Tracking these moving parts by hand for dozens of products can get overwhelming fast. In our ReadyKit <strong>Small business kit: inventory, pricing and sales spreadsheet</strong>, we built a pricing calculator with your fees and margin built right in. You enter your direct costs, packaging, and channel fees, and it immediately calculates your true margin and recommended price. It also tracks profit by month and by sales channel so you can see where your best earnings actually come from.</p><p>The template also keeps stock running smoothly: your stock updates itself from sales and restocks, and a red REORDER alert before you run out prevents missed sales during busy seasons.</p>"
+  },
+  {
+   "h2": "A Simple Checklist for Setting Your Next Price",
+   "html": "<p>Before you publish your next product listing or print a fresh batch of price tags, run through this quick five-step process:</p><ol><li><strong>Add up every direct cost:</strong> Materials, wholesale costs, inner packaging, and your time if you make items by hand.</li><li><strong>Pick your primary target:</strong> Decide whether your goal is an operational markup (e.g., doubling your money with a 100% markup) or a specific profit margin (e.g., maintaining a 55% gross margin).</li><li><strong>Calculate your initial price:</strong> Use the formulas above to establish your baseline retail figure.</li><li><strong>Check platform deductions:</strong> Test the price against checkout fees and platform commissions to confirm your net margin stays healthy.</li><li><strong>Compare with the market:</strong> Make sure the price aligns with your brand positioning, product quality, and audience expectations. If the market will not support the price your margins require, look for ways to reduce component costs rather than slashing your margin.</li></ol>"
+  }
+ ],
+ "faq": [
+  [
+   "Is markup always higher than profit margin?",
+   "Yes, for any profitable item, markup is always higher than profit margin. This is because markup calculates profit as a percentage of your lower cost, whereas margin calculates that same profit as a percentage of your higher selling price."
+  ],
+  [
+   "Can profit margin ever exceed 100%?",
+   "No, gross profit margin can never exceed 100%. Even if an item cost you $0 to produce, your margin would be 100% ($10 profit on a $10 sale). Markup, on the other hand, can easily exceed 100%, 200%, or more when your price is multiple times higher than your cost."
+  ],
+  [
+   "Should I use margin or markup when pricing products?",
+   "Retailers often use markup to quickly set a selling price based on purchase cost. However, you should always check the resulting profit margin to ensure your revenue comfortably covers overhead expenses like rent, marketing, and transaction fees."
+  ],
+  [
+   "What is keystone pricing?",
+   "Keystone pricing is a traditional retail pricing method where an item is marked up by exactly 100% of its wholesale cost. In other words, you double the cost to find your retail price, which results in an exact 50% gross profit margin."
+  ]
+ ],
+ "kw": "how to calculate profit margin and markup",
+ "product": "small-business-inventory-pricing-spreadsheet",
+ "slug": "how-to-calculate-profit-margin-and-markup",
+ "date": "2026-12-12",
+ "model": "gemini-3.8-flash"
+}
