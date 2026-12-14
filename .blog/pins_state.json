@@ -45,9 +45,49 @@
   "https://readykitshop.com/how-to-set-goals-for-2027-that-you-actually-keep.html|img/planner.jpg|Read this first",
   "https://readykitshop.com/gift-shop.html#valentine|img/gift/coupons.jpg|Gift idea she'll love",
   "https://readykitshop.com/umrah-planner-printable.html|img/umrah.jpg|Save for later",
-  "https://readykitshop.com/how-to-write-an-invoice-as-a-freelancer-step-by-step.html|img/invoice.jpg|Save this guide"
+  "https://readykitshop.com/how-to-write-an-invoice-as-a-freelancer-step-by-step.html|img/invoice.jpg|Save this guide",
+  "https://readykitshop.com/kids-advent-calendar-printable.html|img/advent.jpg|Save for later",
+  "https://readykitshop.com/gift-shop.html#amazon|img/books/bible.jpg|Gift book idea",
+  "https://readykitshop.com/gift-shop.html#lineart|img/gift/salty.jpg|Gift idea she'll love",
+  "https://readykitshop.com/printable-christmas-gift-tags.html|img/tags.jpg|Save for later",
+  "https://readykitshop.com/adhd-planner-printable.html|img/adhd.jpg|Print it tonight"
  ],
  "items": [
+  {
+   "title": "ADHD-Friendly Focus Planner",
+   "link": "https://readykitshop.com/adhd-planner-printable.html",
+   "img": "https://readykitshop.com/pins/feed/20261214-4-adhd-friendly-focus-planner.jpg",
+   "desc": "A simple, ADHD-friendly undated planner: brain dump, simple and time-blocked daily pages, weekly reset, habit tracker, dopamine menu, task breakdown and focus sessions. Instant download, print at home in US Letter or A4.",
+   "date": "Mon, 14 Dec 2026 00:05:15 +0000"
+  },
+  {
+   "title": "Christmas Gift Tags",
+   "link": "https://readykitshop.com/printable-christmas-gift-tags.html",
+   "img": "https://readykitshop.com/pins/feed/20261214-3-christmas-gift-tags.jpg",
+   "desc": "32 printable Christmas gift tags in 4 styles with To/From lines. Print on cardstock, cut and wrap tonight. Instant download, print at home in US Letter or A4.",
+   "date": "Mon, 14 Dec 2026 00:06:15 +0000"
+  },
+  {
+   "title": "Saltwater Heals",
+   "link": "https://readykitshop.com/gift-shop.html#lineart",
+   "img": "https://readykitshop.com/pins/feed/20261214-2-saltwater-heals.jpg",
+   "desc": "Waves and sun for beach lovers. Original design, printed on demand and shipped worldwide.",
+   "date": "Mon, 14 Dec 2026 00:07:15 +0000"
+  },
+  {
+   "title": "Large Print Bible Word Search for Adults & Seniors",
+   "link": "https://readykitshop.com/gift-shop.html#amazon",
+   "img": "https://readykitshop.com/pins/feed/20261214-1-large-print-bible-word-search-for-adults.jpg",
+   "desc": "159 extra large print puzzles with a KJV verse every week. Paperback shipped by Amazon.",
+   "date": "Mon, 14 Dec 2026 00:08:15 +0000"
+  },
+  {
+   "title": "Kids Advent Calendar Activity Cards",
+   "link": "https://readykitshop.com/kids-advent-calendar-printable.html",
+   "img": "https://readykitshop.com/pins/feed/20261214-0-kids-advent-calendar-activity-cards.jpg",
+   "desc": "A printable advent calendar for kids: 24 Christmas activity cards, 24 kindness challenge cards, number tags and a colour-in countdown chart. Print today, ready for 1 December. Instant download, print at home in US Letter or A4.",
+   "date": "Mon, 14 Dec 2026 00:09:15 +0000"
+  },
   {
    "title": "How to Write an Invoice as a Freelancer: Step-by-Step",
    "link": "https://readykitshop.com/how-to-write-an-invoice-as-a-freelancer-step-by-step.html",
