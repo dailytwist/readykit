@@ -1,0 +1,158 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How to Publish Books on Amazon KDP with Claude | ReadyKit</title>
+<meta name="description" content="A simple step-by-step course on publishing books on Amazon KDP with Claude: what Claude does, what you must do yourself, and the real mistakes to avoid. First 3 lessons free.">
+<link rel="canonical" href="https://readykitshop.com/amazon-kdp-claude-course.html">
+<meta property="og:title" content="Course: Publish Books on Amazon KDP with Claude"><meta property="og:description" content="Step by step, with the real mistakes to avoid. First 3 lessons free."><meta property="og:image" content="https://readykitshop.com/img/bundle.jpg"><meta property="og:type" content="article">
+<meta name="theme-color" content="#1B2559">
+<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;500;600;700&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css">
+<style>
+.ar{font-family:"Tajawal",var(--body);font-size:18px;line-height:1.9}
+.ar h1,.ar h2,.ar h3{font-family:"Tajawal",var(--display);letter-spacing:0}
+.c-hero{background-color:var(--mist);background-image:radial-gradient(var(--grid) 1.2px,transparent 1.3px);background-size:22px 22px;border-bottom:1px solid var(--line)}
+.c-hero .wrap{padding:56px 20px 48px;max-width:900px}
+.c-hero h1{font-size:clamp(30px,5vw,48px);line-height:1.25;font-weight:800;margin-bottom:14px}
+.c-hero p{color:var(--muted);font-size:19px;margin:0 0 18px}
+.pills{display:flex;flex-wrap:wrap;gap:8px}
+.pills span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:15px;color:var(--ink)}
+.c-body{max-width:900px;margin:0 auto;padding:32px 20px 60px}
+.toc{background:#fff;border:1px solid var(--line);border-radius:var(--r-lg);padding:20px 24px;margin:0 0 28px}
+.toc h2{font-size:22px;margin-bottom:8px}
+.toc ol{margin:0;padding-inline-start:22px}
+.toc a{color:var(--ink-2);text-decoration:none}
+.toc a:hover{text-decoration:underline}
+.lesson{border:1px solid var(--line);border-radius:var(--r-lg);padding:26px 26px 18px;margin:0 0 22px;background:#fff}
+.lesson h2{font-size:clamp(22px,3vw,28px);margin-bottom:6px;display:flex;gap:12px;align-items:center}
+.num{flex:none;width:40px;height:40px;border-radius:12px;background:var(--ink);color:#fff;display:inline-flex;align-items:center;justify-content:center;font-weight:800;font-size:19px}
+.lesson h3{font-size:20px;margin:18px 0 6px}
+.lesson p{margin:8px 0}
+.lesson ul,.lesson ol{padding-inline-start:24px;margin:8px 0}
+.lesson li{margin:4px 0}
+.box{border-radius:var(--r-md);padding:14px 18px;margin:14px 0}
+.box b{display:block;margin-bottom:4px}
+.tip{background:#EEF6FF;border:1px solid #CFE3FF}
+.warn{background:#FFF4F4;border:1px solid #F6CACA}
+.good{background:#F0FAF3;border:1px solid #C9EBD3}
+.who{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:14px 0}
+.who div{border:1px solid var(--line);border-radius:var(--r-md);padding:14px 16px;background:var(--mist)}
+.who h3{margin-top:0}
+.prompt{direction:ltr;text-align:left;background:#10163A;color:#E8ECFF;border-radius:var(--r-md);padding:14px 16px;font:14px/1.6 ui-monospace,Menlo,Consolas,monospace;white-space:pre-wrap;position:relative;margin:10px 0}
+.prompt button{position:absolute;top:8px;right:8px;background:var(--hi);color:#1A1D2B;border:0;border-radius:8px;padding:4px 10px;font:600 13px var(--body);cursor:pointer}
+.done{display:flex;align-items:center;gap:8px;margin-top:14px;padding-top:12px;border-top:1px dashed var(--line);font-size:16px;color:var(--muted);cursor:pointer}
+.done input{width:20px;height:20px;accent-color:var(--ink)}
+.progress{position:sticky;top:66px;z-index:10;background:#fff;border-bottom:1px solid var(--line)}
+.progress .bar{height:6px;background:var(--mist)}
+.progress .bar i{display:block;height:6px;width:0;background:var(--hi);transition:width .3s}
+.progress .wrap{max-width:900px;font-size:14px;color:var(--muted);padding:6px 20px}
+table.t{width:100%;border-collapse:collapse;margin:10px 0;font-size:16px}
+table.t th,table.t td{border:1px solid var(--line);padding:8px 10px;text-align:start;vertical-align:top}
+table.t th{background:var(--mist)}
+.mistake{border-inline-start:4px solid var(--berry);padding:6px 14px;margin:12px 0;background:#FFFBFC}
+.mistake b{color:var(--berry)}
+.check li{list-style:none;position:relative}
+.check{padding-inline-start:4px!important}
+.check li::before{content:"☐ ";color:var(--ink)}
+.en{direction:ltr;unicode-bidi:embed}
+@media (max-width:700px){.who{grid-template-columns:1fr}.lesson{padding:20px 18px 14px}}
+</style></head><body><header class="top" dir="ltr"><div class="wrap"><a class="logo" href="index.html"><i aria-hidden="true"></i><span>ReadyKit</span></a>
+<nav aria-label="Main"><a href="christmas-printables.html">Christmas</a><a href="gift-shop.html">Gift Shop</a><a class="hide-m" href="index.html#shop">Shop</a><a class="hide-m" href="guides.html">Guides</a><a class="hide-m" href="index.html#faq">Help</a><a class="cta" href="index.html#bundles">Bundles</a></nav></div></header><div class="en-c"><section class="c-hero"><div class="wrap">
+<h1>How to Publish Books on Amazon KDP with Claude</h1>
+<p>A simple, step-by-step course anyone can follow. You will learn what Claude can do for you, what you must always do yourself, and the real mistakes we made, so you can avoid them.</p>
+<div class="pills"><span>📚 11 lessons</span><span>🎁 First 3 lessons free</span><a href="amazon-kdp-claude-course-ar.html" style="background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:15px;color:var(--ink);text-decoration:none">العربية</a><span>⏱️ About 1 hour of reading</span><span>🌍 English</span></div>
+</div></section>
+
+<div class="progress" aria-hidden="true"><div class="bar"><i id="pbar"></i></div><div class="wrap" id="ptext">Your progress: 0 of 3 free lessons</div></div>
+
+<main class="c-body">
+
+<div class="box warn"><b>⚠️ An honest word before you start</b>
+This course does not promise quick money. Nobody can guarantee you sales on Amazon. Some of our own books were rejected and blocked because we rushed, and we tell you exactly how in Lesson 9. Our goal is to help you start the right way and keep your account safe.</div>
+
+<nav class="toc" aria-label="Course contents"><h2>Course contents</h2><ol>
+<li><a href="#l1">What is Amazon KDP?</a></li>
+<li><a href="#l2">What is Claude, and how does it help?</a></li>
+<li><a href="#l3">What Claude does, and what you do</a></li>
+<li><a href="#buy">Before you start: account and settings</a></li>
+<li><a href="#buy">How to choose a book idea that sells</a></li>
+<li><a href="#buy">Making the book with Claude: interior and cover</a></li>
+<li><a href="#buy">Quality check: how to be sure it is good</a></li>
+<li><a href="#buy">Publishing on KDP step by step</a></li>
+<li><a href="#buy">The mistakes we made (the most important lesson)</a></li>
+<li><a href="#buy">Amazon ads on a small budget</a></li>
+<li><a href="#buy">Golden rules and final checklist</a></li>
+</ol></nav>
+
+<section class="lesson" id="l1"><h2><span class="num">1</span>What is Amazon KDP?</h2>
+<p><b>KDP</b> stands for Kindle Direct Publishing. It is a free Amazon platform that lets anyone publish a book and sell it in Amazon stores around the world.</p>
+<h3>How does it work? A simple example</h3>
+<ol>
+<li>You make a book (a PDF for the inside pages and a file for the cover).</li>
+<li>You upload it to KDP and add its title, description and price.</li>
+<li>Amazon reviews it, then puts it on sale.</li>
+<li>When someone buys it, Amazon prints and ships it. You do not print or ship anything.</li>
+<li>Amazon pays you part of the price (your <b>royalty</b>).</li>
+</ol>
+<h3>Book types</h3>
+<table class="t"><tr><th>Type</th><th>What it is</th><th>Example</th></tr>
+<tr><td>Paperback</td><td>Printed book with a soft cover</td><td>Puzzle book, coloring book</td></tr>
+<tr><td>Hardcover</td><td>Printed with a hard cover, higher price</td><td>Gift book</td></tr>
+<tr><td>eBook</td><td>Read on Kindle or a phone</td><td>Story, guide</td></tr></table>
+<div class="box tip"><b>💡 Royalty example</b>A paperback priced at $9.99 with a printing cost of about $3.24 earns you roughly $2.75 per copy sold on Amazon.com. Numbers change with page count, price and country, and KDP calculates them for you when you enter a price.</div>
+<label class="done"><input type="checkbox" data-l="1"> I finished this lesson</label></section>
+
+<section class="lesson" id="l2"><h2><span class="num">2</span>What is Claude, and how does it help?</h2>
+<p><b>Claude</b> is an AI assistant. You tell it what you want in plain words, and it works with you. For a book project it can:</p>
+<ul>
+<li>🔎 <b>Research</b> book ideas with real demand and study competitors.</li>
+<li>✍️ <b>Write</b> the content: instructions, description, title, keywords.</li>
+<li>🧩 <b>Create</b> puzzles and pages, and check every puzzle has one correct solution.</li>
+<li>🎨 <b>Design</b> the interior PDF and the cover at the correct sizes.</li>
+<li>🖱️ <b>Fill in</b> the KDP pages in your browser for you (if you connect it to your browser).</li>
+<li>📊 <b>Read</b> your ad results and suggest what to change.</li>
+</ul>
+<div class="box tip"><b>💡 Key idea</b>Claude is very fast. That is good and dangerous at the same time: speed tempts you to publish many books. Amazon does not like that. Lesson 9 explains why.</div>
+<label class="done"><input type="checkbox" data-l="2"> I finished this lesson</label></section>
+
+<section class="lesson" id="l3"><h2><span class="num">3</span>What Claude does, and what you do</h2>
+<p>The way we work: <b>Claude does the work, you watch and approve</b>. But some things must always stay in your hands, to protect your account and your money.</p>
+<div class="who">
+<div><h3>🤖 Claude does</h3><ul>
+<li>Finds the idea</li><li>Makes the pages and cover</li><li>Checks the files technically</li><li>Writes the title, description and keywords</li><li>Fills in KDP and uploads the files</li><li>Saves the book as a Draft</li><li>Analyzes ads and suggests changes</li></ul></div>
+<div><h3>🧑 You do yourself</h3><ul>
+<li>Sign in to your account (password and code)</li><li>Accept the terms</li><li>Click <b>Publish</b></li><li>Approve any spending (ads)</li><li>Look through the book with your own eyes</li><li>Make every final decision</li></ul></div>
+</div>
+<div class="box warn"><b>🔐 Safety rule</b>Never give your password to any tool or type it in a chat. Sign in yourself in the browser, then let Claude continue.</div>
+<div class="box warn"><b>🚫 Do not let Claude run alone without watching</b>We tried an "agent" that worked alone every day in our Amazon account. The result: many books and edits nobody reviewed, then rejections and blocks. Watch every step.</div>
+<label class="done"><input type="checkbox" data-l="3"> I finished this lesson</label></section>
+
+<section class="lesson" id="buy" style="border:2px solid var(--ink);background:var(--mist)">
+<h2><span class="num">🔒</span>The rest of the course: 8 more lessons</h2>
+<p>You just read the first 3 lessons for free. The full course has 11 lessons, delivered as an English PDF and an Arabic PDF right after purchase:</p>
+<ol start="4"><li>Before you start: account and settings</li><li>How to choose a book idea that sells</li><li>Making the book with Claude: interior and cover</li><li>Quality check: how to be sure it is good</li><li>Publishing on KDP step by step</li><li><b>The mistakes we made (the most important lesson)</b></li><li>Amazon ads on a small budget</li><li>Golden rules and final checklist</li></ol>
+<p>+ ready-to-copy prompts for Claude and a checklist for every book.</p>
+<p><a class="btn" href="https://payhip.com/b/kNCwT" style="font-size:18px">Get the full course: $14.99</a></p>
+<p style="font-size:14px;color:var(--muted)">Secure checkout with Payhip (card or PayPal). Instant download.</p></section>
+
+<p style="font-size:14px;color:var(--muted)">Disclaimer: this course is for education only and reflects our own experience. ReadyKit is not affiliated with Amazon or Anthropic (the maker of Claude). Amazon, KDP and Kindle are trademarks of Amazon; Claude is a trademark of Anthropic. Rules can change, so always check the official KDP guidelines. No earnings are guaranteed.</p>
+</main>
+</div><footer dir="ltr"><div class="wrap"><div><a href="about.html">About</a><a href="guides.html">Guides</a><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a><a href="refund.html">Refunds</a><a href="license.html">Licenses</a><a href="index.html#contact">Contact</a></div>
+<div>© 2026 ReadyKit. Secure checkout through Etsy.</div></div></footer>
+<script>
+(function(){
+  var K='rk-kdp-course', st={};
+  try{st=JSON.parse(localStorage.getItem(K)||'{}')}catch(e){}
+  var boxes=[].slice.call(document.querySelectorAll('.done input'));
+  function upd(){var n=boxes.filter(function(b){return b.checked}).length;
+    document.getElementById('pbar').style.width=(n/boxes.length*100)+'%';
+    document.getElementById('ptext').textContent='Your progress: '+n+' of '+boxes.length+' free lessons';}
+  boxes.forEach(function(b){b.checked=!!st[b.dataset.l];b.addEventListener('change',function(){st[b.dataset.l]=b.checked;try{localStorage.setItem(K,JSON.stringify(st))}catch(e){}upd();});});
+  upd();
+  [].forEach.call(document.querySelectorAll('.prompt button'),function(btn){btn.addEventListener('click',function(){
+    var t=btn.parentNode.textContent.replace(/^Copy|^Copied!/,'').trim();
+    function ok(){btn.textContent='Copied!';setTimeout(function(){btn.textContent='Copy'},1500)}
+    if(navigator.clipboard){navigator.clipboard.writeText(t).then(ok,function(){})}else{ok()}
+  })});
+})();
+</script>
+</body></html>
