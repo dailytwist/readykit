@@ -1,0 +1,140 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Course: Faceless YouTube Puzzle Channel with Claude | ReadyKit</title>
+<meta name="description" content="Learn to make puzzle Shorts with code and Claude, with no camera and no face. Real channel numbers and the mistakes to avoid. First 3 lessons free.">
+<link rel="canonical" href="https://readykitshop.com/youtube-puzzle-channel-claude-course.html">
+<meta property="og:title" content="Course: Faceless YouTube Puzzle Channel with Claude"><meta property="og:description" content="Learn to make puzzle Shorts with code and Claude, with no camera and no face. Real channel numbers and the mistakes to avoid. First 3 lessons free."><meta property="og:image" content="https://readykitshop.com/img/bundle.jpg"><meta property="og:type" content="article">
+<link rel="alternate" hreflang="en" href="https://readykitshop.com/youtube-puzzle-channel-claude-course.html"><link rel="alternate" hreflang="ar" href="https://readykitshop.com/youtube-puzzle-channel-claude-course-ar.html"><link rel="alternate" hreflang="x-default" href="https://readykitshop.com/youtube-puzzle-channel-claude-course.html"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Course", "name": "Faceless YouTube Puzzle Channel with Claude", "description": "Make puzzle Shorts with code and Claude, with no camera and no face.", "inLanguage": "en", "url": "https://readykitshop.com/youtube-puzzle-channel-claude-course.html", "provider": {"@type": "Organization", "name": "ReadyKit", "sameAs": "https://readykitshop.com"}, "offers": {"@type": "Offer", "price": "19.00", "priceCurrency": "USD", "category": "Paid", "url": "https://payhip.com/b/htcCV"}, "hasCourseInstance": {"@type": "CourseInstance", "courseMode": "online", "courseWorkload": "PT1H"}, "isAccessibleForFree": false}</script><meta name="theme-color" content="#1B2559">
+<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;500;600;700&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css">
+<style>
+.ar{font-family:"Tajawal",var(--body);font-size:18px;line-height:1.9}
+.ar h1,.ar h2,.ar h3{font-family:"Tajawal",var(--display);letter-spacing:0}
+.c-hero{background-color:var(--mist);background-image:radial-gradient(var(--grid) 1.2px,transparent 1.3px);background-size:22px 22px;border-bottom:1px solid var(--line)}
+.c-hero .wrap{padding:56px 20px 48px;max-width:900px}
+.c-hero h1{font-size:clamp(30px,5vw,48px);line-height:1.25;font-weight:800;margin-bottom:14px}
+.c-hero p{color:var(--muted);font-size:19px;margin:0 0 18px}
+.pills{display:flex;flex-wrap:wrap;gap:8px}
+.pills span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:15px;color:var(--ink)}
+.c-body{max-width:900px;margin:0 auto;padding:32px 20px 60px}
+.toc{background:#fff;border:1px solid var(--line);border-radius:var(--r-lg);padding:20px 24px;margin:0 0 28px}
+.toc h2{font-size:22px;margin-bottom:8px}
+.toc ol{margin:0;padding-inline-start:22px}
+.toc a{color:var(--ink-2);text-decoration:none}
+.toc a:hover{text-decoration:underline}
+.lesson{border:1px solid var(--line);border-radius:var(--r-lg);padding:26px 26px 18px;margin:0 0 22px;background:#fff}
+.lesson h2{font-size:clamp(22px,3vw,28px);margin-bottom:6px;display:flex;gap:12px;align-items:center}
+.num{flex:none;width:40px;height:40px;border-radius:12px;background:var(--ink);color:#fff;display:inline-flex;align-items:center;justify-content:center;font-weight:800;font-size:19px}
+.lesson h3{font-size:20px;margin:18px 0 6px}
+.lesson p{margin:8px 0}
+.lesson ul,.lesson ol{padding-inline-start:24px;margin:8px 0}
+.lesson li{margin:4px 0}
+.box{border-radius:var(--r-md);padding:14px 18px;margin:14px 0}
+.box b{display:block;margin-bottom:4px}
+.tip{background:#EEF6FF;border:1px solid #CFE3FF}
+.warn{background:#FFF4F4;border:1px solid #F6CACA}
+.good{background:#F0FAF3;border:1px solid #C9EBD3}
+.who{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:14px 0}
+.who div{border:1px solid var(--line);border-radius:var(--r-md);padding:14px 16px;background:var(--mist)}
+.who h3{margin-top:0}
+.prompt{direction:ltr;text-align:left;background:#10163A;color:#E8ECFF;border-radius:var(--r-md);padding:14px 16px;font:14px/1.6 ui-monospace,Menlo,Consolas,monospace;white-space:pre-wrap;position:relative;margin:10px 0}
+.prompt button{position:absolute;top:8px;right:8px;background:var(--hi);color:#1A1D2B;border:0;border-radius:8px;padding:4px 10px;font:600 13px var(--body);cursor:pointer}
+.done{display:flex;align-items:center;gap:8px;margin-top:14px;padding-top:12px;border-top:1px dashed var(--line);font-size:16px;color:var(--muted);cursor:pointer}
+.done input{width:20px;height:20px;accent-color:var(--ink)}
+.progress{position:sticky;top:66px;z-index:10;background:#fff;border-bottom:1px solid var(--line)}
+.progress .bar{height:6px;background:var(--mist)}
+.progress .bar i{display:block;height:6px;width:0;background:var(--hi);transition:width .3s}
+.progress .wrap{max-width:900px;font-size:14px;color:var(--muted);padding:6px 20px}
+table.t{width:100%;border-collapse:collapse;margin:10px 0;font-size:16px}
+table.t th,table.t td{border:1px solid var(--line);padding:8px 10px;text-align:start;vertical-align:top}
+table.t th{background:var(--mist)}
+.mistake{border-inline-start:4px solid var(--berry);padding:6px 14px;margin:12px 0;background:#FFFBFC}
+.mistake b{color:var(--berry)}
+.check li{list-style:none;position:relative}
+.check{padding-inline-start:4px!important}
+.check li::before{content:"☐ ";color:var(--ink)}
+.en{direction:ltr;unicode-bidi:embed}
+@media (max-width:700px){.who{grid-template-columns:1fr}.lesson{padding:20px 18px 14px}}
+</style></head><body><header class="top" dir="ltr"><div class="wrap"><a class="logo" href="index.html"><i aria-hidden="true"></i><span>ReadyKit</span></a>
+<nav aria-label="Main"><a href="christmas-printables.html">Christmas</a><a href="gift-shop.html">Gift Shop</a><a class="hide-m" href="index.html#shop">Shop</a><a class="hide-m" href="guides.html">Guides</a><a class="hide-m" href="index.html#faq">Help</a><a class="cta" href="index.html#bundles">Bundles</a></nav></div></header><div class="en-c"><section class="c-hero"><div class="wrap">
+<h1>Course: A Faceless YouTube Puzzle Channel with Claude</h1>
+<p>How to make puzzle Shorts with code, with no camera and no face, publish them and grow your channel. With real numbers from our own channel and the mistakes to avoid.</p>
+<div class="pills"><span>📚 11 lessons</span><span>🎁 First 3 lessons free</span><a href="youtube-puzzle-channel-claude-course-ar.html" style="background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:15px;color:var(--ink);text-decoration:none">العربية</a><span>📊 Real numbers</span><span>🌍 English</span></div>
+</div></section>
+
+<div class="progress" aria-hidden="true"><div class="bar"><i id="pbar"></i></div><div class="wrap" id="ptext">Your progress: 0 of 3 free lessons</div></div>
+
+<main class="c-body">
+
+<div class="box warn"><b>⚠️ An honest word before you start</b>
+Our channel reached about 27,000 views in 28 days, but it has <b>not yet</b> reached YouTube's monetization requirements. This course does not promise money. It teaches a practical way to make and publish content, and tells you what worked for us and what did not.</div>
+
+<nav class="toc" aria-label="Course contents"><h2>Course contents</h2><ol>
+<li><a href="#l1">Why a faceless puzzle channel?</a></li>
+<li><a href="#l2">How Claude helps, and who does what</a></li>
+<li><a href="#l3">Choosing your channel idea</a></li>
+<li><a href="#buy">Opening and setting up the channel</a></li>
+<li><a href="#buy">Making videos with code and Claude</a></li>
+<li><a href="#buy">Sound and music you are allowed to use</a></li>
+<li><a href="#buy">Titles, descriptions and hashtags</a></li>
+<li><a href="#buy">Publishing and scheduling</a></li>
+<li><a href="#buy">Our real numbers and what we learned</a></li>
+<li><a href="#buy">Monetization rules and mistakes that block it</a></li>
+<li><a href="#buy">A 30-day plan and checklist</a></li>
+</ol></nav>
+
+<section class="lesson" id="l1"><h2><span class="num">1</span>Why a faceless puzzle channel?</h2>
+<p>Short puzzle videos (like "find the odd one out") do well on YouTube Shorts because:</p>
+<ul>
+<li>👀 Viewers <b>take part</b>: they try to solve it, rewatch, and comment how far they got.</li>
+<li>🌍 <b>No language needed</b>: pictures work in every country, so you reach the whole world.</li>
+<li>🙈 <b>Your face</b> and voice never appear.</li>
+<li>🤖 <b>Made with code</b>: Claude writes a program that builds the whole video, so you can make several a day.</li>
+</ul>
+<div class="box tip"><b>💡 Example</b>A 7-level video. Each level shows a grid of the same emoji with one different, plus a countdown. Each level the grid gets bigger and the time shorter. At the end: "How many did you get? Comment below".</div>
+<label class="done"><input type="checkbox" data-l="1"> I finished this lesson</label></section>
+
+<section class="lesson" id="l2"><h2><span class="num">2</span>How Claude helps, and who does what</h2>
+<div class="who">
+<div><h3>🤖 Claude does</h3><ul>
+<li>Suggests puzzle ideas</li><li>Writes the video program (Python)</li><li>Makes and checks the videos</li><li>Writes titles, descriptions and hashtags</li><li>Uploads to YouTube from your browser</li><li>Reads your analytics and suggests changes</li></ul></div>
+<div><h3>🧑 You do yourself</h3><ul>
+<li>Open the channel and sign in yourself</li><li>Watch each video before it goes out</li><li>Decide what is published and when</li><li>Link your earnings account (AdSense) yourself</li><li>Never share your password</li></ul></div>
+</div>
+<div class="box warn"><b>🔐 Safety rule</b>Sign in yourself in the browser, then let Claude work on the same page. Never type your password in a chat.</div>
+<label class="done"><input type="checkbox" data-l="2"> I finished this lesson</label></section>
+
+<section class="lesson" id="l3"><h2><span class="num">3</span>Choosing your channel idea</h2>
+<p>Pick one type of puzzle and stick with it. YouTube understands your channel faster when its content is clear.</p>
+<table class="t"><tr><th>Idea</th><th>Example</th></tr>
+<tr><td>Find the odd one</td><td>A grid of 🐶 with one 🐸</td></tr>
+<tr><td>Find the number or letter</td><td>A grid of 8s with one 3</td></tr>
+<tr><td>How many triangles?</td><td>A simple shape</td></tr>
+<tr><td>Memory test</td><td>Show a picture, then ask about it</td></tr></table>
+<div class="prompt"><button type="button">Copy</button>Suggest 5 faceless YouTube Shorts puzzle formats that <section class="lesson" id="buy" style="border:2px solid var(--ink);background:var(--mist)"><h2><span class="num">🔒</span>The rest of the course: 8 more lessons</h2><p>You just read the first 3 lessons for free. The full course has 11 lessons, delivered as an English PDF and an Arabic PDF right after purchase:</p><ol start="4"><li>Opening and setting up the channel</li><li>Making videos with code and Claude</li><li>Sound and music you are allowed to use</li><li>Titles, descriptions and hashtags</li><li>Publishing and scheduling</li><li><b>Our real numbers and what we learned</b></li><li>Monetization rules and mistakes that block it</li><li>A 30-day plan and checklist</li></ol><p>+ ready-to-copy prompts for Claude to build the videos, and a 30-day plan.</p><p><a class="btn" href="https://payhip.com/b/htcCV" style="font-size:18px">Get the full course: $19</a></p><p style="font-size:14px;color:var(--muted)">Secure checkout with Payhip (card or PayPal). Instant download.</p></section>o comment and subscribe.</li>
+</ul>
+<p>Congratulations! 🎉 You now know how to make puzzle videos with code, how to publish them, and what to avoid.</p>
+<label class="done"><input type="checkbox" data-l="11"> I finished this lesson</label></section>
+
+<p style="font-size:14px;color:var(--muted)">Disclaimer: this course is for education only and reflects our own experience. ReadyKit is not affiliated with YouTube, Google or Anthropic (the maker of Claude). YouTube is a trademark of Google; Claude is a trademark of Anthropic. Rules can change, so always check YouTube's official pages. No earnings are guaranteed.</p>
+</main>
+</div><footer dir="ltr"><div class="wrap"><div><a href="about.html">About</a><a href="guides.html">Guides</a><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a><a href="refund.html">Refunds</a><a href="license.html">Licenses</a><a href="index.html#contact">Contact</a></div>
+<div>© 2026 ReadyKit. Secure checkout through Etsy.</div></div></footer>
+<script>
+(function(){
+  var K='rk-kdp-course', st={};
+  try{st=JSON.parse(localStorage.getItem(K)||'{}')}catch(e){}
+  var boxes=[].slice.call(document.querySelectorAll('.done input'));
+  function upd(){var n=boxes.filter(function(b){return b.checked}).length;
+    document.getElementById('pbar').style.width=(n/boxes.length*100)+'%';
+    document.getElementById('ptext').textContent='Your progress: '+n+' of '+boxes.length+' free lessons';}
+  boxes.forEach(function(b){b.checked=!!st[b.dataset.l];b.addEventListener('change',function(){st[b.dataset.l]=b.checked;try{localStorage.setItem(K,JSON.stringify(st))}catch(e){}upd();});});
+  upd();
+  [].forEach.call(document.querySelectorAll('.prompt button'),function(btn){btn.addEventListener('click',function(){
+    var t=btn.parentNode.textContent.replace(/^Copy|^Copied!/,'').trim();
+    function ok(){btn.textContent='Copied!';setTimeout(function(){btn.textContent='Copy'},1500)}
+    if(navigator.clipboard){navigator.clipboard.writeText(t).then(ok,function(){})}else{ok()}
+  })});
+})();
+</script>
+</body></html>
