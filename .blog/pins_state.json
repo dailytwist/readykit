@@ -85,9 +85,49 @@
   "https://readykitshop.com/what-to-include-on-an-invoice-complete-checklist.html|img/invoice.jpg|Save this guide",
   "https://readykitshop.com/home-management-binder-printable.html|img/binder.jpg|Instant download",
   "https://readykitshop.com/letter-from-santa-printable-kit.html|img/santa.jpg|Printable you can use today",
-  "https://readykitshop.com/50-30-20-budget-rule-explained-with-real-examples.html|img/budget.jpg|Step-by-step guide"
+  "https://readykitshop.com/50-30-20-budget-rule-explained-with-real-examples.html|img/budget.jpg|Step-by-step guide",
+  "https://readykitshop.com/printable-mazes-for-kids-60.html|img/mazes.jpg|Print it tonight",
+  "https://readykitshop.com/find-the-odd-one-out-printable-puzzles-kids.html|img/oddone.jpg|Save for later",
+  "https://readykitshop.com/math-worksheets-printable-kids-50.html|img/math.jpg|Save for later",
+  "https://readykitshop.com/wedding-planning-checklist-12-months-to-the-big-day.html|img/wedding.jpg|Free guide",
+  "https://readykitshop.com/2027-planner-printable.html|img/planner.jpg|Print it tonight"
  ],
  "items": [
+  {
+   "title": "2027 Planner",
+   "link": "https://readykitshop.com/2027-planner-printable.html",
+   "img": "https://readykitshop.com/pins/feed/20261221-4-2027-planner.jpg",
+   "desc": "92 pages to plan your whole year: year at a glance, goals, 12 monthly calendars, 53 weekly pages, habit trackers, budget pages and notes. Instant download, print at home in US Letter or A4.",
+   "date": "Mon, 21 Dec 2026 18:09:29 +0000"
+  },
+  {
+   "title": "Wedding Planning Checklist: 12 Months to the Big Day",
+   "link": "https://readykitshop.com/wedding-planning-checklist-12-months-to-the-big-day.html",
+   "img": "https://readykitshop.com/pins/feed/20261221-3-wedding-planning-checklist-12-months-to.jpg",
+   "desc": "Step-by-step 12-month wedding planning checklist to help you book vendors, manage your budget, track RSVPs, and stay calm leading up to the big day. Free step-by-step guide from ReadyKit.",
+   "date": "Mon, 21 Dec 2026 18:10:29 +0000"
+  },
+  {
+   "title": "Math Practice: 50 Worksheets",
+   "link": "https://readykitshop.com/math-worksheets-printable-kids-50.html",
+   "img": "https://readykitshop.com/pins/feed/20261221-2-math-practice-50-worksheets.jpg",
+   "desc": "1,000 addition, subtraction and times-table problems with answers. Instant download, print at home in US Letter or A4.",
+   "date": "Mon, 21 Dec 2026 18:11:29 +0000"
+  },
+  {
+   "title": "Find the Odd One Out: 100 Picture Puzzles",
+   "link": "https://readykitshop.com/find-the-odd-one-out-printable-puzzles-kids.html",
+   "img": "https://readykitshop.com/pins/feed/20261221-1-find-the-odd-one-out-100-picture-puzzles.jpg",
+   "desc": "100 colorful spot-the-odd-one puzzles, Easy to Expert, with answer key. Instant download, print at home in US Letter or A4.",
+   "date": "Mon, 21 Dec 2026 18:12:29 +0000"
+  },
+  {
+   "title": "Amazing Mazes: 60 Printable Mazes",
+   "link": "https://readykitshop.com/printable-mazes-for-kids-60.html",
+   "img": "https://readykitshop.com/pins/feed/20261221-0-amazing-mazes-60-printable-mazes.jpg",
+   "desc": "60 mazes with cute animal start and goal, solutions included. Instant download, print at home in US Letter or A4.",
+   "date": "Mon, 21 Dec 2026 18:13:29 +0000"
+  },
   {
    "title": "50/30/20 Budget Rule Explained with Real Examples",
    "link": "https://readykitshop.com/50-30-20-budget-rule-explained-with-real-examples.html",
@@ -472,41 +512,6 @@
    "img": "https://readykitshop.com/pins/feed/20261211-0-how-to-track-expenses-in-google-sheets-s.jpg",
    "desc": "Learn how to track expenses in Google Sheets with this free, step-by-step guide. Set up categories, formulas, and simple charts to manage your money. Free step-by-step guide from ReadyKit.",
    "date": "Fri, 11 Dec 2026 02:00:14 +0000"
-  },
-  {
-   "title": "Mindful Mandalas Coloring Book",
-   "link": "https://readykitshop.com/mandala-coloring-book-for-adults-printable.html",
-   "img": "https://readykitshop.com/pins/feed/20261209-4-mindful-mandalas-coloring-book.jpg",
-   "desc": "40 printable mandala coloring pages for adults: 20 bold & easy designs and 20 detailed ones. Instant PDF download in US Letter and A4 \u2014 print as many times as you like. Instant download, print at home in US Letter or A4.",
-   "date": "Wed, 09 Dec 2026 23:39:20 +0000"
-  },
-  {
-   "title": "Letter from Santa Kit",
-   "link": "https://readykitshop.com/letter-from-santa-printable-kit.html",
-   "img": "https://readykitshop.com/pins/feed/20261209-3-letter-from-santa-kit.jpg",
-   "desc": "A fill-in letter from Santa, an official Nice List certificate, a letter to Santa with wish list and a North Pole envelope. Print tonight. Instant download, print at home in US Letter or A4.",
-   "date": "Wed, 09 Dec 2026 23:40:20 +0000"
-  },
-  {
-   "title": "How to Write a Resume With No Experience: Step-by-Step Guide",
-   "link": "https://readykitshop.com/how-to-write-a-resume-with-no-experience-step-by-step-guide.html",
-   "img": "https://readykitshop.com/pins/feed/20261209-2-how-to-write-a-resume-with-no-experience.jpg",
-   "desc": "Learn how to write a resume with no experience. Discover how to highlight transferable skills, coursework, projects, and formatting tips to land interviews. Free step-by-step guide from ReadyKit.",
-   "date": "Wed, 09 Dec 2026 23:41:20 +0000"
-  },
-  {
-   "title": "How to Write an Invoice as a Freelancer: Step-by-Step",
-   "link": "https://readykitshop.com/how-to-write-an-invoice-as-a-freelancer-step-by-step.html",
-   "img": "https://readykitshop.com/pins/feed/20261209-1-how-to-write-an-invoice-as-a-freelancer.jpg",
-   "desc": "Learn how to write an invoice as a freelancer with clear steps, professional layouts, essential details, and practical tips to get paid on time. Free step-by-step guide from ReadyKit.",
-   "date": "Wed, 09 Dec 2026 23:42:20 +0000"
-  },
-  {
-   "title": "Christmas Bingo Printable",
-   "link": "https://readykitshop.com/christmas-bingo-printable-30-cards.html",
-   "img": "https://readykitshop.com/pins/feed/20261209-0-christmas-bingo-printable.jpg",
-   "desc": "30 unique printable Christmas bingo cards with calling cards and easy rules. For family nights, classrooms and office parties. Instant download, print at home in US Letter or A4.",
-   "date": "Wed, 09 Dec 2026 23:43:20 +0000"
   }
  ]
 }
