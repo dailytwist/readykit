@@ -34,6 +34,10 @@ def catalog():
                 book = sid == "amazon"
                 items.append(dict(kind="book" if book else "gift", url=f"{URL}/gift-shop.html#{sid}", img=img.group(1), title=strip(h3.group(1)),
                                   desc=strip(p.group(1)) if p else "", tag=strip(kind.group(1)) if kind else "Gift idea"))
+    gm = (ROOT / "games.html").read_text()
+    for m in re.finditer(r'href="(https://playgama\.ai/play/[a-z0-9]+)"[^>]*><img src="([^"]+)"(.*?)(?=href="https://playgama\.ai/play/[a-z0-9]+"[^>]*><img|</main>|$)', gm, re.S):
+        c = m.group(3); h = re.search(r"<h[23]>(.*?)</h[23]>", c, re.S); p = re.search(r"<p>(.*?)</p>", c, re.S)
+        if h: items.append(dict(kind="game", url=m.group(1), img=m.group(2), title=strip(h.group(1)), desc=strip(p.group(1)) if p else "", tag="Play free · No download"))
     for f in sorted((HERE / "posts").glob("*.json")):
         p = json.loads(f.read_text())
         pr = ROOT / f"{p['product']}.html"
@@ -45,7 +49,8 @@ def catalog():
 HEAD = {"printable": ["Print it tonight", "Instant download", "Printable you can use today", "Save for later"],
         "gift": ["Gift idea she'll love", "Original design", "Gift guide pick", "Cute gift idea"],
         "book": ["Gift book idea", "Screen-free fun", "Large print puzzles", "Stocking stuffer idea"],
-        "guide": ["Free guide", "Read this first", "Step-by-step guide", "Save this guide"]}
+        "guide": ["Free guide", "Read this first", "Step-by-step guide", "Save this guide"],
+        "game": ["Free game, play now", "No download needed", "Play on your phone", "Can you beat it?"]}
 THEMES = [("#FDE8EE", "#1B2559", "#D9406E"), ("#EEF2FF", "#1B2559", "#3B5BDB"), ("#FFF4E0", "#1B2559", "#C2410C"),
           ("#E9F7EF", "#16352A", "#15803D"), ("#1B2559", "#FFFFFF", "#FFE14D")]
 
@@ -101,7 +106,7 @@ def main():
         render(it, h, THEMES[(len(state["done"]) + n) % len(THEMES)], OUT / name)
         desc = (it["desc"] or it["title"]) + " " + {"printable": "Instant download, print at home in US Letter or A4.",
                 "gift": "Original design, printed on demand and shipped worldwide.", "book": "Paperback shipped by Amazon.",
-                "guide": "Free step-by-step guide from ReadyKit."}[it["kind"]]
+                "guide": "Free step-by-step guide from ReadyKit.", "game": "Free browser game: play instantly on phone or PC, no download, no sign-up."}[it["kind"]]
         state["items"].insert(0, {"title": it["title"][:100], "link": it["url"], "img": f"{URL}/pins/feed/{name}",
                                   "desc": desc[:480], "date": format_datetime(now - dt.timedelta(minutes=n))})
         state["done"].append(key)
