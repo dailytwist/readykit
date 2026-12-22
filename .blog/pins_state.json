@@ -90,9 +90,41 @@
   "https://readykitshop.com/find-the-odd-one-out-printable-puzzles-kids.html|img/oddone.jpg|Save for later",
   "https://readykitshop.com/math-worksheets-printable-kids-50.html|img/math.jpg|Save for later",
   "https://readykitshop.com/wedding-planning-checklist-12-months-to-the-big-day.html|img/wedding.jpg|Free guide",
-  "https://readykitshop.com/2027-planner-printable.html|img/planner.jpg|Print it tonight"
+  "https://readykitshop.com/2027-planner-printable.html|img/planner.jpg|Print it tonight",
+  "https://readykitshop.com/2027-planner-printable.html|img/planner.jpg|Save for later",
+  "https://readykitshop.com/2027-weekly-planner-printable-dated.html|img/wplan.jpg|Printable you can use today",
+  "https://readykitshop.com/2027-budget-planner-printable.html|img/budget27.jpg|Printable you can use today",
+  "https://readykitshop.com/2027-planner-bundle-printable.html|img/mega-1.jpg|Instant download"
  ],
  "items": [
+  {
+   "title": "2027 Fresh Start Mega Bundle",
+   "link": "https://readykitshop.com/2027-planner-bundle-printable.html",
+   "img": "https://readykitshop.com/pins/feed/20261222-3-2027-fresh-start-mega-bundle.jpg",
+   "desc": "15 printables, 900+ pages: budget planner, weekly planner, life organizer, journal, recipes, resume pack, puzzles and Christmas fun. Instant download, print at home in US Letter or A4.",
+   "date": "Tue, 22 Dec 2026 14:25:36 +0000"
+  },
+  {
+   "title": "2027 Budget Planner",
+   "link": "https://readykitshop.com/2027-budget-planner-printable.html",
+   "img": "https://readykitshop.com/pins/feed/20261222-2-2027-budget-planner.jpg",
+   "desc": "51 printable pages to plan, track and save: monthly budgets, expense and bill trackers, savings challenge and debt payoff. Instant download, print at home in US Letter or A4.",
+   "date": "Tue, 22 Dec 2026 14:26:36 +0000"
+  },
+  {
+   "title": "2027 Weekly Planner Printable",
+   "link": "https://readykitshop.com/2027-weekly-planner-printable-dated.html",
+   "img": "https://readykitshop.com/pins/feed/20261222-1-2027-weekly-planner-printable.jpg",
+   "desc": "Dated 2027 weekly planner printable PDF: year at a glance, goals page, 12 monthly calendars and 53 weekly spreads. Monday start, A4 and US Letter, instant download. Instant download, print at home in US Letter or A4.",
+   "date": "Tue, 22 Dec 2026 14:27:36 +0000"
+  },
+  {
+   "title": "2027 Planner",
+   "link": "https://readykitshop.com/2027-planner-printable.html",
+   "img": "https://readykitshop.com/pins/feed/20261222-0-2027-planner.jpg",
+   "desc": "92 pages to plan your whole year: year at a glance, goals, 12 monthly calendars, 53 weekly pages, habit trackers, budget pages and notes. Instant download, print at home in US Letter or A4.",
+   "date": "Tue, 22 Dec 2026 14:28:36 +0000"
+  },
   {
    "title": "2027 Planner",
    "link": "https://readykitshop.com/2027-planner-printable.html",
@@ -484,34 +516,6 @@
    "img": "https://readykitshop.com/pins/feed/20261211-4-how-to-finish-the-quran-in-ramadan-a-sim.jpg",
    "desc": "Want to complete the Quran this Ramadan? Follow this simple daily reading plan with page breakdowns, prayer routines, and tips to keep your momentum. Free step-by-step guide from ReadyKit.",
    "date": "Fri, 11 Dec 2026 01:56:14 +0000"
-  },
-  {
-   "title": "Resume + Cover Letter Pack",
-   "link": "https://readykitshop.com/resume-template-word-google-docs.html",
-   "img": "https://readykitshop.com/pins/feed/20261211-3-resume-cover-letter-pack.jpg",
-   "desc": "4 professional resume designs, each with a matching cover letter. Replace the sample text with yours and send it today. Instant download, print at home in US Letter or A4.",
-   "date": "Fri, 11 Dec 2026 01:57:14 +0000"
-  },
-  {
-   "title": "Wedding Planning Checklist: 12 Months to the Big Day",
-   "link": "https://readykitshop.com/wedding-planning-checklist-12-months-to-the-big-day.html",
-   "img": "https://readykitshop.com/pins/feed/20261211-2-wedding-planning-checklist-12-months-to.jpg",
-   "desc": "Step-by-step 12-month wedding planning checklist to help you book vendors, manage your budget, track RSVPs, and stay calm leading up to the big day. Free step-by-step guide from ReadyKit.",
-   "date": "Fri, 11 Dec 2026 01:58:14 +0000"
-  },
-  {
-   "title": "50/30/20 Budget Rule Explained with Real Examples",
-   "link": "https://readykitshop.com/50-30-20-budget-rule-explained-with-real-examples.html",
-   "img": "https://readykitshop.com/pins/feed/20261211-1-50-30-20-budget-rule-explained-with-real.jpg",
-   "desc": "Learn how the 50/30/20 budget rule works with clear math examples. Easily divide your income into needs, wants, and savings goals today. Free step-by-step guide from ReadyKit.",
-   "date": "Fri, 11 Dec 2026 01:59:14 +0000"
-  },
-  {
-   "title": "How to Track Expenses in Google Sheets (Step-by-Step)",
-   "link": "https://readykitshop.com/how-to-track-expenses-in-google-sheets-step-by-step.html",
-   "img": "https://readykitshop.com/pins/feed/20261211-0-how-to-track-expenses-in-google-sheets-s.jpg",
-   "desc": "Learn how to track expenses in Google Sheets with this free, step-by-step guide. Set up categories, formulas, and simple charts to manage your money. Free step-by-step guide from ReadyKit.",
-   "date": "Fri, 11 Dec 2026 02:00:14 +0000"
   }
  ]
 }

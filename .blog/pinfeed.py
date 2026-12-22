@@ -84,6 +84,9 @@ def render(it, head, theme, path):
 def main():
     state = json.loads(STATE.read_text()) if STATE.exists() else {"done": [], "items": []}
     cat = catalog(); random.seed(dt.date.today().toordinal())
+    import os
+    only = os.environ.get("PIN_ONLY")
+    if only: cat = [it for it in cat if re.search(only, it["url"] + " " + it["title"], re.I) and it["kind"] != "gift"]
     cand = [(it, h) for it in cat for h in HEAD[it["kind"]] if f'{it["url"]}|{it["img"]}|{h}' not in state["done"]]
     # never two pins for the same page on one day; mix kinds
     random.shuffle(cand); picked, seen = [], set()
