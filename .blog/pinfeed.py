@@ -15,7 +15,7 @@ strip = lambda s: html.unescape(re.sub(r"<[^>]+>", "", s)).strip()
 
 def catalog():
     items = []
-    idx = (ROOT / "index.html").read_text()
+    idx = (ROOT / "shop.html").read_text()
     for m in re.finditer(r'<article class="card"[^>]*>(.*?)</article>', idx, re.S):
         c = m.group(1)
         a = re.search(r'href="([a-z0-9-]+\.html)"', c); img = re.search(r'<img src="([^"]+)"', c)
@@ -34,10 +34,8 @@ def catalog():
                 book = sid == "amazon"
                 items.append(dict(kind="book" if book else "gift", url=f"{URL}/gift-shop.html#{sid}", img=img.group(1), title=strip(h3.group(1)),
                                   desc=strip(p.group(1)) if p else "", tag=strip(kind.group(1)) if kind else "Gift idea"))
-    gm = (ROOT / "games.html").read_text()
-    for m in re.finditer(r'href="(https://playgama\.ai/play/[a-z0-9]+)"[^>]*><img src="([^"]+)"(.*?)(?=href="https://playgama\.ai/play/[a-z0-9]+"[^>]*><img|</main>|$)', gm, re.S):
-        c = m.group(3); h = re.search(r"<h[23]>(.*?)</h[23]>", c, re.S); p = re.search(r"<p>(.*?)</p>", c, re.S)
-        if h: items.append(dict(kind="game", url=m.group(1), img=m.group(2), title=strip(h.group(1)), desc=strip(p.group(1)) if p else "", tag="Play free · No download"))
+    for g in json.loads((HERE / "games.json").read_text()):
+        items.append(dict(kind="game", url=g["play"], img=g["img"], title=g["name"], desc=g["desc"], tag="Play free · No download"))
     for f in sorted((HERE / "posts").glob("*.json")):
         p = json.loads(f.read_text())
         pr = ROOT / f"{p['product']}.html"

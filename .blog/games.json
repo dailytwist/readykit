@@ -1,0 +1,98 @@
+[
+ {
+  "url": "hoppy-market-shop-tycoon-game.html",
+  "name": "Hoppy Market: Shop Tycoon",
+  "img": "img/games/hoppy-market.jpg",
+  "play": "https://playgama.ai/play/kq5juww5qrqr7s",
+  "desc": "Grow carrots, bake bread and run the busiest bunny market in town. Hire helpers and unlock new shelves.",
+  "cat": "tycoon"
+ },
+ {
+  "url": "cozy-knit-shop-knitting-game.html",
+  "name": "Cozy Knit Shop",
+  "img": "img/games/cozy-knit-shop.jpg",
+  "play": "https://playgama.ai/play/ailylz5spfayzx",
+  "desc": "Knit sweaters, dresses and winter clothes for your customers by the fire. Add names, letters and motifs.",
+  "cat": "cozy"
+ },
+ {
+  "url": "moto-blaze-3d-motorcycle-racing-game.html",
+  "name": "Moto Blaze 3D: World Rider",
+  "img": "img/games/moto-blaze-3d.jpg",
+  "play": "https://playgama.ai/play/lersgrc22l67nt",
+  "desc": "300+ km/h through Casablanca, Paris, Tokyo and Dubai. Wheelies, ramp jumps and nitro.",
+  "cat": "racing"
+ },
+ {
+  "url": "moto-blaze-flip-rider-dirt-bike-game.html",
+  "name": "Moto Blaze: Flip Rider",
+  "img": "img/games/moto-blaze-flip-rider.jpg",
+  "play": "https://playgama.ai/play/f2uqmlnxc2rl6h",
+  "desc": "Backflip your dirt bike from Marrakech to Tokyo. 45 levels in 12 countries.",
+  "cat": "racing"
+ },
+ {
+  "url": "night-watch-horror-game.html",
+  "name": "Night Watch: The Still Museum",
+  "img": "img/games/night-watch.jpg",
+  "play": "https://playgama.ai/play/ia3llrbscjn4cy",
+  "desc": "You are the night guard. The statue only moves when no one is watching. Survive five nights.",
+  "cat": "scary"
+ },
+ {
+  "url": "courier-rush-delivery-game.html",
+  "name": "Courier Rush",
+  "img": "img/games/courier-rush.jpg",
+  "play": "https://playgama.ai/play/3jcqtjcqkkn2go",
+  "desc": "Deliver packages before time runs out. Dodge traffic and hit nitro across 5 worlds.",
+  "cat": "racing"
+ },
+ {
+  "url": "honey-empire-idle-bee-tycoon.html",
+  "name": "Honey Empire: Idle Bee Tycoon",
+  "img": "img/games/honey-empire.jpg",
+  "play": "https://playgama.ai/play/z6qr52qvkddlyw",
+  "desc": "Tap the hive, hire bees and build a honey empire that keeps growing while you are away.",
+  "cat": "tycoon"
+ },
+ {
+  "url": "who-did-it-mystery-detective-game.html",
+  "name": "Who Did It? Mystery Files",
+  "img": "img/games/who-did-it.jpg",
+  "play": "https://playgama.ai/play/g4m656szumfubv",
+  "desc": "Search 3D crime scenes, question the suspects and name the culprit. 3 cases to solve.",
+  "cat": "scary"
+ },
+ {
+  "url": "petal-chain-garden-puzzle-game.html",
+  "name": "Petal Chain: Garden Puzzle",
+  "img": "img/games/petal-chain.jpg",
+  "play": "https://playgama.ai/play/6c4wqsodmgneq4",
+  "desc": "Turn the buds and send pollen through the garden until every flower blooms. 60 relaxing levels.",
+  "cat": "puzzle cozy"
+ },
+ {
+  "url": "prism-blocks-block-puzzle-game.html",
+  "name": "Prism Blocks",
+  "img": "img/games/prism-blocks.jpg",
+  "play": "https://playgama.ai/play/kyamkxtbo2244z",
+  "desc": "Place the blocks, clear lines and chain combos for a high score.",
+  "cat": "puzzle"
+ },
+ {
+  "url": "tower-stack-game.html",
+  "name": "Tower Stack: Sky High",
+  "img": "img/games/tower-stack.jpg",
+  "play": "https://playgama.ai/play/tp62ond622wafa",
+  "desc": "Tap at the right moment to stack the tower as high as you can.",
+  "cat": "arcade"
+ },
+ {
+  "url": "odd-one-out-game.html",
+  "name": "Odd One Out",
+  "img": "img/games/odd-one-out.jpg",
+  "play": "https://playgama.ai/play/yhaa4gqpkxk6wt",
+  "desc": "Spot the one that is different before the time runs out.",
+  "cat": "puzzle arcade"
+ }
+]

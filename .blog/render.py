@@ -92,7 +92,7 @@ intro = re.search(r'<main class="wrap doc">(<h1>.*?</h1><p>.*?</p>)', gmain, re.
 (ROOT / "guides.html").write_text(tpl.replace(gmain, f'<main class="wrap doc">{intro}{lst}</main>'))
 
 # homepage: keep the "Learn something useful" block showing the six newest guides
-idx_f = ROOT / "index.html"
+idx_f = ROOT / "shop.html"
 idx = idx_f.read_text()
 if "<!--latest-guides-->" in idx:
     def _short(t, n=110):
