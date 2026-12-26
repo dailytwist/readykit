@@ -14,6 +14,17 @@ footer = rest.split("</main>", 1)[1]
 posts = sorted((json.loads(f.read_text()) for f in (HERE / "posts").glob("*.json")), key=lambda p: (p["date"], p["slug"]), reverse=True)
 
 
+def seo_title(t):
+    """Keep the browser title short enough for Google (about 60 characters)."""
+    full = t + " | ReadyKit"
+    if len(full) <= 62:
+        return full
+    for sep in (" | ", ": ", " (", " — "):
+        if sep in t and 20 <= len(t.split(sep)[0]) and len(t.split(sep)[0] + " | ReadyKit") <= 62:
+            return t.split(sep)[0] + " | ReadyKit"
+    return t if len(t) <= 66 else t[:60].rsplit(" ", 1)[0]
+
+
 def set_meta(h, title, desc, url, img):
     h = re.sub(r"<title>.*?</title>", f"<title>{e(title)}</title>", h, flags=re.S)
     h = re.sub(r'(<meta name="description" content=")[^"]*', lambda m: m.group(1) + e(desc), h)
@@ -63,7 +74,7 @@ for p in posts:
               {"@type": "ListItem", "position": 3, "name": p["title"], "item": url}]},
           {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
               {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in p["faq"]]}]
-    h = set_meta(head, p["title"] + " | ReadyKit", p["description"], url, f"{URL}/{pr['img']}")
+    h = set_meta(head, seo_title(p["title"]), p["description"], url, f"{URL}/{pr['img']}")
     h += "".join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in ld)
     main = (f'<main class="wrap doc"><p class="crumbs"><a href="index.html">Home</a> / <a href="guides.html">Guides</a></p>'
             f'<h1>{e(p["title"])}</h1><p class="small">Updated {p["date"]}</p>{p["intro"]}{body}'
@@ -79,6 +90,17 @@ lst = "".join(f'<h2><a href="{a}">{t}</a></h2><p>{d}</p>' for a, t, d in items)
 gmain = re.search(r'<main class="wrap doc">.*?</main>', tpl, re.S).group(0)
 intro = re.search(r'<main class="wrap doc">(<h1>.*?</h1><p>.*?</p>)', gmain, re.S).group(1)
 (ROOT / "guides.html").write_text(tpl.replace(gmain, f'<main class="wrap doc">{intro}{lst}</main>'))
+
+# homepage: keep the "Learn something useful" block showing the six newest guides
+idx_f = ROOT / "index.html"
+idx = idx_f.read_text()
+if "<!--latest-guides-->" in idx:
+    def _short(t, n=110):
+        t = html.unescape(t)
+        return t if len(t) <= n else t[:n].rsplit(" ", 1)[0] + "…"
+    cards = "".join(f'<li><a href="{a}"><b>{t.split(" | ")[0]}</b><span>{e(_short(d))}</span></a></li>' for a, t, d in items[:6])
+    idx = re.sub(r"<!--latest-guides-->.*?<!--/latest-guides-->", lambda m: f'<!--latest-guides--><ul class="glist">{cards}</ul><!--/latest-guides-->', idx, flags=re.S)
+    idx_f.write_text(idx)
 
 # sitemap
 sm = (ROOT / "sitemap.xml").read_text()
