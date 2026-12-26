@@ -7,6 +7,9 @@ if(p&&Date.now()>Date.UTC(2027,0,11,8))p.remove();
 var here=location.pathname.split('/').pop()||'index.html';if(here.indexOf('.')<0)here+='.html';
 document.querySelectorAll('#mainnav a').forEach(function(a){if(a.getAttribute('href')===here)a.setAttribute('aria-current','page');});
 
+var lg=document.querySelector('.lang');if(lg)document.addEventListener('click',function(e){if(!lg.contains(e.target))lg.removeAttribute('open')});
+var sg=document.getElementById('suggest');if(sg){try{var ls=JSON.parse(sg.textContent),my=(navigator.languages||[navigator.language]).map(function(x){return x.slice(0,2).toLowerCase()}),k=my[0],off=null;try{off=localStorage.getItem('rk-lang-off')}catch(e){}
+if(ls[k]&&!off){var d=document.createElement('div');d.className='sugg';d.lang=k;if(k==='ar')d.dir='rtl';var a=document.createElement('a');a.href='/'+k+'/';a.textContent=ls[k];var c=document.createElement('button');c.type='button';c.setAttribute('aria-label','Close');c.textContent='\u00d7';c.onclick=function(){d.remove();try{localStorage.setItem('rk-lang-off','1')}catch(e){}};d.appendChild(a);d.appendChild(c);document.body.appendChild(d);}}catch(e){}}
 var T=document.getElementById('tiles'),inp=document.querySelector('.find input');
 if(!T)return;
 var tiles=[].slice.call(T.querySelectorAll('[data-name]')),ch=[].slice.call(document.querySelectorAll('.gchips button')),none=document.getElementById('none'),cat='all';
@@ -18,6 +21,6 @@ ch.forEach(function(b){b.addEventListener('click',function(){pick(b.dataset.f)})
 inp.addEventListener('input',function(){if(cat!=='all')pick('all');else draw();});
 inp.form.addEventListener('submit',function(e){e.preventDefault();var f=tiles.filter(function(t){return !t.hidden});if(inp.value.trim()&&f.length===1)location.href=f[0].querySelector('a').href;});
 document.getElementById('reset').addEventListener('click',function(){inp.value='';pick('all')});
-document.getElementById('dice').addEventListener('click',function(){location.href=tiles[Math.floor(Math.random()*tiles.length)].querySelector('a').href});
+document.getElementById('dice').addEventListener('click',function(){tiles[Math.floor(Math.random()*tiles.length)].querySelector('a').click()});
 var q0=new URLSearchParams(location.search).get('q');if(q0){inp.value=q0;draw();}
 })();

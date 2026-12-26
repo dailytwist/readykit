@@ -20,7 +20,7 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python .blog/writer.py
       - name: Build the guide pages, guides list and sitemap
-        run: python .blog/render.py
+        run: python .blog/render.py && python .blog/languages.py
       - name: Publish
         run: |
           git config user.name "readykit-bot"
