@@ -10,7 +10,7 @@
  {
   "url": "cozy-knit-shop-knitting-game.html",
   "name": "Cozy Knit Shop",
-  "img": "img/games/cozy-knit-shop.jpg",
+  "img": "img/games/cozy-knit-shop-cover.jpg",
   "play": "https://playgama.ai/play/ailylz5spfayzx",
   "desc": "Knit sweaters, dresses and winter clothes for your customers by the fire. Add names, letters and motifs.",
   "cat": "cozy"
@@ -50,7 +50,7 @@
  {
   "url": "honey-empire-idle-bee-tycoon.html",
   "name": "Honey Empire: Idle Bee Tycoon",
-  "img": "img/games/honey-empire.jpg",
+  "img": "img/games/honey-empire-cover.jpg",
   "play": "https://playgama.ai/play/z6qr52qvkddlyw",
   "desc": "Tap the hive, hire bees and build a honey empire that keeps growing while you are away.",
   "cat": "tycoon"
@@ -66,7 +66,7 @@
  {
   "url": "petal-chain-garden-puzzle-game.html",
   "name": "Petal Chain: Garden Puzzle",
-  "img": "img/games/petal-chain.jpg",
+  "img": "img/games/petal-chain-cover.jpg",
   "play": "https://playgama.ai/play/6c4wqsodmgneq4",
   "desc": "Turn the buds and send pollen through the garden until every flower blooms. 60 relaxing levels.",
   "cat": "puzzle cozy"
@@ -74,7 +74,7 @@
  {
   "url": "prism-blocks-block-puzzle-game.html",
   "name": "Prism Blocks",
-  "img": "img/games/prism-blocks.jpg",
+  "img": "img/games/prism-blocks-cover.jpg",
   "play": "https://playgama.ai/play/kyamkxtbo2244z",
   "desc": "Place the blocks, clear lines and chain combos for a high score.",
   "cat": "puzzle"
@@ -82,7 +82,7 @@
  {
   "url": "tower-stack-game.html",
   "name": "Tower Stack: Sky High",
-  "img": "img/games/tower-stack.jpg",
+  "img": "img/games/tower-stack-cover.jpg",
   "play": "https://playgama.ai/play/tp62ond622wafa",
   "desc": "Tap at the right moment to stack the tower as high as you can.",
   "cat": "arcade"
@@ -90,7 +90,7 @@
  {
   "url": "odd-one-out-game.html",
   "name": "Odd One Out",
-  "img": "img/games/odd-one-out.jpg",
+  "img": "img/games/odd-one-out-cover.jpg",
   "play": "https://playgama.ai/play/yhaa4gqpkxk6wt",
   "desc": "Spot the one that is different before the time runs out.",
   "cat": "puzzle arcade"

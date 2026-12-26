@@ -398,3 +398,4 @@ footer.site{background:#0F1D70;color:#C8D0F7}footer.site h4{text-transform:none;
 footer.site .fbrand .logo{height:36px;margin:0}footer.site .fbrand{align-self:start;display:block!important}
 @media(max-width:860px){.stage i{width:64px;height:64px;border-radius:18px;inset:auto 14px 14px auto;margin:0}.stage i svg{width:34px}}
 .crumbs,.pp nav.crumbs{gap:2px}.pp nav.crumbs a{padding:4px 6px}
+.act svg{width:25%;max-width:92px}@media(max-width:1200px) and (min-width:821px){.act svg{width:21%;right:12px;top:10px}}
