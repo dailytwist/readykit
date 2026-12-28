@@ -135,9 +135,49 @@
   "https://readykitshop.com/weekly-planning-routine-a-simple-sunday-reset.html|img/planner.jpg|Free guide",
   "https://playgama.ai/play/ailylz5spfayzx|img/games/cozy-knit-shop-cover.jpg|Free game, play now",
   "https://playgama.ai/play/f2uqmlnxc2rl6h|img/games/moto-blaze-flip-rider.jpg|Can you beat it?",
-  "https://readykitshop.com/gift-shop.html#lineart|img/gift/salty.jpg|Cute gift idea"
+  "https://readykitshop.com/gift-shop.html#lineart|img/gift/salty.jpg|Cute gift idea",
+  "https://playgama.ai/play/tp62ond622wafa|img/games/tower-stack-cover.jpg|Free game, play now",
+  "https://readykitshop.com/gift-shop.html#amazon|img/books/ramadan.jpg|Stocking stuffer idea",
+  "https://playgama.ai/play/lersgrc22l67nt|img/games/moto-blaze-3d.jpg|Can you beat it?",
+  "https://readykitshop.com/how-to-write-an-invoice-as-a-freelancer-step-by-step.html|img/invoice.jpg|Read this first",
+  "https://readykitshop.com/christmas-activity-pack-for-kids.html|img/kids.jpg|Save for later"
  ],
  "items": [
+  {
+   "title": "Kids Christmas Activity Pack",
+   "link": "https://readykitshop.com/christmas-activity-pack-for-kids.html",
+   "img": "https://readykitshop.com/pins/feed/20261228-4-kids-christmas-activity-pack.jpg",
+   "desc": "17 printable Christmas pages for kids: letter to Santa, Official Nice List certificate, colouring pages, word searches, mazes, a countdown paper chain and gift tags. Instant download, print at home in US Letter or A4.",
+   "date": "Mon, 28 Dec 2026 19:22:46 +0000"
+  },
+  {
+   "title": "How to Write an Invoice as a Freelancer: Step-by-Step",
+   "link": "https://readykitshop.com/how-to-write-an-invoice-as-a-freelancer-step-by-step.html",
+   "img": "https://readykitshop.com/pins/feed/20261228-3-how-to-write-an-invoice-as-a-freelancer.jpg",
+   "desc": "Learn how to write an invoice as a freelancer with clear steps, professional layouts, essential details, and practical tips to get paid on time. Free step-by-step guide from ReadyKit.",
+   "date": "Mon, 28 Dec 2026 19:23:46 +0000"
+  },
+  {
+   "title": "Moto Blaze 3D: World Rider",
+   "link": "https://playgama.ai/play/lersgrc22l67nt",
+   "img": "https://readykitshop.com/pins/feed/20261228-2-moto-blaze-3d-world-rider.jpg",
+   "desc": "300+ km/h through Casablanca, Paris, Tokyo and Dubai. Wheelies, ramp jumps and nitro. Free browser game: play instantly on phone or PC, no download, no sign-up.",
+   "date": "Mon, 28 Dec 2026 19:24:46 +0000"
+  },
+  {
+   "title": "My Ramadan & Eid Activity Book for Kids 4-8",
+   "link": "https://readykitshop.com/gift-shop.html#amazon",
+   "img": "https://readykitshop.com/pins/feed/20261228-1-my-ramadan-eid-activity-book-for-kids-4.jpg",
+   "desc": "Coloring, fasting tracker, good deeds chart, mazes and Eid card pages. Paperback shipped by Amazon.",
+   "date": "Mon, 28 Dec 2026 19:25:46 +0000"
+  },
+  {
+   "title": "Tower Stack: Sky High",
+   "link": "https://playgama.ai/play/tp62ond622wafa",
+   "img": "https://readykitshop.com/pins/feed/20261228-0-tower-stack-sky-high.jpg",
+   "desc": "Tap at the right moment to stack the tower as high as you can. Free browser game: play instantly on phone or PC, no download, no sign-up.",
+   "date": "Mon, 28 Dec 2026 19:26:46 +0000"
+  },
   {
    "title": "Saltwater Heals",
    "link": "https://readykitshop.com/gift-shop.html#lineart",
@@ -522,41 +562,6 @@
    "img": "https://readykitshop.com/pins/feed/20261220-0-family-wall-calendar-ideas-to-organise-a.jpg",
    "desc": "Discover practical family wall calendar ideas to organise your busy home. Learn color-coding tricks, monthly layout setups, and easy weekly routines. Free step-by-step guide from ReadyKit.",
    "date": "Sun, 20 Dec 2026 14:50:24 +0000"
-  },
-  {
-   "title": "Budget & Expense Tracker",
-   "link": "https://readykitshop.com/budget-expense-tracker-spreadsheet.html",
-   "img": "https://readykitshop.com/pins/feed/20261219-4-budget-expense-tracker.jpg",
-   "desc": "Type what you earn and spend \u2014 the dashboard does the maths: monthly totals, budget vs. actual, charts, savings goals and a debt payoff tracker. Instant download, print at home in US Letter or A4.",
-   "date": "Sat, 19 Dec 2026 14:35:21 +0000"
-  },
-  {
-   "title": "2027 Budget Planner",
-   "link": "https://readykitshop.com/2027-budget-planner-printable.html",
-   "img": "https://readykitshop.com/pins/feed/20261219-3-2027-budget-planner.jpg",
-   "desc": "51 printable pages to plan, track and save: monthly budgets, expense and bill trackers, savings challenge and debt payoff. Instant download, print at home in US Letter or A4.",
-   "date": "Sat, 19 Dec 2026 14:36:21 +0000"
-  },
-  {
-   "title": "Kids Christmas Activity Pack",
-   "link": "https://readykitshop.com/christmas-activity-pack-for-kids.html",
-   "img": "https://readykitshop.com/pins/feed/20261219-2-kids-christmas-activity-pack.jpg",
-   "desc": "17 printable Christmas pages for kids: letter to Santa, Official Nice List certificate, colouring pages, word searches, mazes, a countdown paper chain and gift tags. Instant download, print at home in US Letter or A4.",
-   "date": "Sat, 19 Dec 2026 14:37:21 +0000"
-  },
-  {
-   "title": "How to Manage Inventory for a Small Online Shop",
-   "link": "https://readykitshop.com/how-to-manage-inventory-for-a-small-online-shop.html",
-   "img": "https://readykitshop.com/pins/feed/20261219-1-how-to-manage-inventory-for-a-small-onli.jpg",
-   "desc": "Learn how to manage inventory for a small online shop step-by-step. Set reorder points, organize stock, track sales, and avoid stockouts with ease. Free step-by-step guide from ReadyKit.",
-   "date": "Sat, 19 Dec 2026 14:38:21 +0000"
-  },
-  {
-   "title": "What to Include on an Invoice: Complete Checklist",
-   "link": "https://readykitshop.com/what-to-include-on-an-invoice-complete-checklist.html",
-   "img": "https://readykitshop.com/pins/feed/20261219-0-what-to-include-on-an-invoice-complete-c.jpg",
-   "desc": "Wondering what to include on an invoice? Use this clear checklist covering essential details, line items, payment terms, and layout tips to get paid promptly. Free step-by-step guide from ReadyKit.",
-   "date": "Sat, 19 Dec 2026 14:39:21 +0000"
   }
  ]
 }
