@@ -140,9 +140,49 @@
   "https://readykitshop.com/gift-shop.html#amazon|img/books/ramadan.jpg|Stocking stuffer idea",
   "https://playgama.ai/play/lersgrc22l67nt|img/games/moto-blaze-3d.jpg|Can you beat it?",
   "https://readykitshop.com/how-to-write-an-invoice-as-a-freelancer-step-by-step.html|img/invoice.jpg|Read this first",
-  "https://readykitshop.com/christmas-activity-pack-for-kids.html|img/kids.jpg|Save for later"
+  "https://readykitshop.com/christmas-activity-pack-for-kids.html|img/kids.jpg|Save for later",
+  "https://readykitshop.com/how-to-build-an-emergency-fund-step-by-step.html|img/budget.jpg|Save this guide",
+  "https://readykitshop.com/mandala-coloring-book-for-adults-printable.html|img/mandala.jpg|Printable you can use today",
+  "https://readykitshop.com/letter-from-santa-printable-kit.html|img/santa.jpg|Instant download",
+  "https://readykitshop.com/kids-advent-calendar-printable.html|img/advent.jpg|Instant download",
+  "https://readykitshop.com/find-the-odd-one-out-printable-puzzles-kids.html|img/oddone.jpg|Printable you can use today"
  ],
  "items": [
+  {
+   "title": "Find the Odd One Out: 100 Picture Puzzles",
+   "link": "https://readykitshop.com/find-the-odd-one-out-printable-puzzles-kids.html",
+   "img": "https://readykitshop.com/pins/feed/20261229-4-find-the-odd-one-out-100-picture-puzzles.jpg",
+   "desc": "100 colorful spot-the-odd-one puzzles, Easy to Expert, with answer key. Instant download, print at home in US Letter or A4.",
+   "date": "Tue, 29 Dec 2026 16:43:28 +0000"
+  },
+  {
+   "title": "Kids Advent Calendar Activity Cards",
+   "link": "https://readykitshop.com/kids-advent-calendar-printable.html",
+   "img": "https://readykitshop.com/pins/feed/20261229-3-kids-advent-calendar-activity-cards.jpg",
+   "desc": "A printable advent calendar for kids: 24 Christmas activity cards, 24 kindness challenge cards, number tags and a colour-in countdown chart. Print today, ready for 1 December. Instant download, print at home in US Letter or A4.",
+   "date": "Tue, 29 Dec 2026 16:44:28 +0000"
+  },
+  {
+   "title": "Letter from Santa Kit",
+   "link": "https://readykitshop.com/letter-from-santa-printable-kit.html",
+   "img": "https://readykitshop.com/pins/feed/20261229-2-letter-from-santa-kit.jpg",
+   "desc": "A fill-in letter from Santa, an official Nice List certificate, a letter to Santa with wish list and a North Pole envelope. Print tonight. Instant download, print at home in US Letter or A4.",
+   "date": "Tue, 29 Dec 2026 16:45:28 +0000"
+  },
+  {
+   "title": "Mindful Mandalas Coloring Book",
+   "link": "https://readykitshop.com/mandala-coloring-book-for-adults-printable.html",
+   "img": "https://readykitshop.com/pins/feed/20261229-1-mindful-mandalas-coloring-book.jpg",
+   "desc": "40 printable mandala coloring pages for adults: 20 bold & easy designs and 20 detailed ones. Instant PDF download in US Letter and A4 \u2014 print as many times as you like. Instant download, print at home in US Letter or A4.",
+   "date": "Tue, 29 Dec 2026 16:46:28 +0000"
+  },
+  {
+   "title": "How to Build an Emergency Fund Step by Step",
+   "link": "https://readykitshop.com/how-to-build-an-emergency-fund-step-by-step.html",
+   "img": "https://readykitshop.com/pins/feed/20261229-0-how-to-build-an-emergency-fund-step-by-s.jpg",
+   "desc": "Learn how to build an emergency fund step by step. Discover practical targets, where to keep your cash, and simple habits to protect your household. Free step-by-step guide from ReadyKit.",
+   "date": "Tue, 29 Dec 2026 16:47:28 +0000"
+  },
   {
    "title": "Kids Christmas Activity Pack",
    "link": "https://readykitshop.com/christmas-activity-pack-for-kids.html",
@@ -527,41 +567,6 @@
    "img": "https://readykitshop.com/pins/feed/20261221-0-amazing-mazes-60-printable-mazes.jpg",
    "desc": "60 mazes with cute animal start and goal, solutions included. Instant download, print at home in US Letter or A4.",
    "date": "Mon, 21 Dec 2026 18:13:29 +0000"
-  },
-  {
-   "title": "50/30/20 Budget Rule Explained with Real Examples",
-   "link": "https://readykitshop.com/50-30-20-budget-rule-explained-with-real-examples.html",
-   "img": "https://readykitshop.com/pins/feed/20261220-4-50-30-20-budget-rule-explained-with-real.jpg",
-   "desc": "Learn how the 50/30/20 budget rule works with clear math examples. Easily divide your income into needs, wants, and savings goals today. Free step-by-step guide from ReadyKit.",
-   "date": "Sun, 20 Dec 2026 14:46:24 +0000"
-  },
-  {
-   "title": "Letter from Santa Kit",
-   "link": "https://readykitshop.com/letter-from-santa-printable-kit.html",
-   "img": "https://readykitshop.com/pins/feed/20261220-3-letter-from-santa-kit.jpg",
-   "desc": "A fill-in letter from Santa, an official Nice List certificate, a letter to Santa with wish list and a North Pole envelope. Print tonight. Instant download, print at home in US Letter or A4.",
-   "date": "Sun, 20 Dec 2026 14:47:24 +0000"
-  },
-  {
-   "title": "Home Management Binder",
-   "link": "https://readykitshop.com/home-management-binder-printable.html",
-   "img": "https://readykitshop.com/pins/feed/20261220-2-home-management-binder.jpg",
-   "desc": "Organise your whole home in one binder: cleaning schedules, meal planner and grocery list, monthly budget and bills, family calendar, home maintenance and emergency info. Instant download, print at home in US Letter or A4.",
-   "date": "Sun, 20 Dec 2026 14:48:24 +0000"
-  },
-  {
-   "title": "What to Include on an Invoice: Complete Checklist",
-   "link": "https://readykitshop.com/what-to-include-on-an-invoice-complete-checklist.html",
-   "img": "https://readykitshop.com/pins/feed/20261220-1-what-to-include-on-an-invoice-complete-c.jpg",
-   "desc": "Wondering what to include on an invoice? Use this clear checklist covering essential details, line items, payment terms, and layout tips to get paid promptly. Free step-by-step guide from ReadyKit.",
-   "date": "Sun, 20 Dec 2026 14:49:24 +0000"
-  },
-  {
-   "title": "Family Wall Calendar Ideas to Organise a Busy Home",
-   "link": "https://readykitshop.com/family-wall-calendar-ideas-to-organise-a-busy-home.html",
-   "img": "https://readykitshop.com/pins/feed/20261220-0-family-wall-calendar-ideas-to-organise-a.jpg",
-   "desc": "Discover practical family wall calendar ideas to organise your busy home. Learn color-coding tricks, monthly layout setups, and easy weekly routines. Free step-by-step guide from ReadyKit.",
-   "date": "Sun, 20 Dec 2026 14:50:24 +0000"
   }
  ]
 }
