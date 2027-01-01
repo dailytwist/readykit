@@ -94,5 +94,13 @@
   "play": "https://playgama.ai/play/yhaa4gqpkxk6wt",
   "desc": "Spot the one that is different before the time runs out.",
   "cat": "puzzle arcade"
+ },
+ {
+  "url": "scorpion-man-sword-fighting-game.html",
+  "name": "Scorpion Man: Oath of the Desert",
+  "img": "img/games/scorpion-man.jpg",
+  "play": "https://www.mydailytwist.com/games/scorpion-man/?play=1",
+  "desc": "Five chapters of sword fights, wild animals and a giant scorpion, told like a film.",
+  "cat": "arcade"
  }
 ]

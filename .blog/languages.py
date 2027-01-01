@@ -8,7 +8,7 @@ for l in (H/'i18n.txt').read_text().splitlines():
     if l.startswith('@'):c,n=l[1:].split('|');cur=L[c]=dict(name=n)
     elif l:k,v=l.split('=',1);cur[k]=v
 home=(R/'index.html').read_text()
-ORDER=['hoppy','moto-blaze-flip','petal','courier','honey','night','prism','moto-blaze-3d','who','cozy','tower','odd']
+ORDER=['hoppy','moto-blaze-flip','petal','courier','honey','night','prism','moto-blaze-3d','who','cozy','tower','odd','scorpion']
 G=json.loads((H/'games.json').read_text())
 alt=f'<link rel="alternate" hreflang="en" href="{U}/">'+''.join(f'<link rel="alternate" hreflang="{"zh-Hans" if c=="zh" else c}" href="{U}/{c}/">' for c in L)+f'<link rel="alternate" hreflang="x-default" href="{U}/">'
 GLOBE='<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3.5 6 3.5 9s-.5 6-3.5 9c-3-3-3.5-6-3.5-9S9 6 12 3z"/></svg>'
