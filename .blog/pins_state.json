@@ -155,9 +155,49 @@
   "https://playgama.ai/play/kyamkxtbo2244z|img/games/prism-blocks-cover.jpg|Free game, play now",
   "https://readykitshop.com/how-to-calculate-profit-margin-and-markup.html|img/shop.jpg|Read this first",
   "https://playgama.ai/play/6c4wqsodmgneq4|img/games/petal-chain-cover.jpg|Free game, play now",
-  "https://readykitshop.com/50-30-20-budget-rule-explained-with-real-examples.html|img/budget.jpg|Free guide"
+  "https://readykitshop.com/50-30-20-budget-rule-explained-with-real-examples.html|img/budget.jpg|Free guide",
+  "https://www.mydailytwist.com/games/scorpion-man/?play=1|img/games/scorpion-man.jpg|Play on your phone",
+  "https://readykitshop.com/ramadan-goals-for-kids-and-families-a-complete-guide.html|img/ramadan.jpg|Read this first",
+  "https://playgama.ai/play/ailylz5spfayzx|img/games/cozy-knit-shop-cover.jpg|Can you beat it?",
+  "https://readykitshop.com/small-business-inventory-pricing-spreadsheet.html|img/shop.jpg|Print it tonight",
+  "https://readykitshop.com/wedding-planning-checklist-12-months-to-the-big-day.html|img/wedding.jpg|Save this guide"
  ],
  "items": [
+  {
+   "title": "Wedding Planning Checklist: 12 Months to the Big Day",
+   "link": "https://readykitshop.com/wedding-planning-checklist-12-months-to-the-big-day.html",
+   "img": "https://readykitshop.com/pins/feed/20270101-4-wedding-planning-checklist-12-months-to.jpg",
+   "desc": "Step-by-step 12-month wedding planning checklist to help you book vendors, manage your budget, track RSVPs, and stay calm leading up to the big day. Free step-by-step guide from ReadyKit.",
+   "date": "Fri, 01 Jan 2027 16:51:37 +0000"
+  },
+  {
+   "title": "Small Shop Business Kit",
+   "link": "https://readykitshop.com/small-business-inventory-pricing-spreadsheet.html",
+   "img": "https://readykitshop.com/pins/feed/20270101-3-small-shop-business-kit.jpg",
+   "desc": "Stock levels, a pricing calculator, sales log, customers and a profit dashboard \u2014 one file to run your shop. Instant download, print at home in US Letter or A4.",
+   "date": "Fri, 01 Jan 2027 16:52:37 +0000"
+  },
+  {
+   "title": "Cozy Knit Shop",
+   "link": "https://playgama.ai/play/ailylz5spfayzx",
+   "img": "https://readykitshop.com/pins/feed/20270101-2-cozy-knit-shop.jpg",
+   "desc": "Knit sweaters, dresses and winter clothes for your customers by the fire. Add names, letters and motifs. Free browser game: play instantly on phone or PC, no download, no sign-up.",
+   "date": "Fri, 01 Jan 2027 16:53:37 +0000"
+  },
+  {
+   "title": "Ramadan Goals for Kids and Families: A Complete Guide",
+   "link": "https://readykitshop.com/ramadan-goals-for-kids-and-families-a-complete-guide.html",
+   "img": "https://readykitshop.com/pins/feed/20270101-1-ramadan-goals-for-kids-and-families-a-co.jpg",
+   "desc": "Discover practical Ramadan goals for kids and families. Explore age-based ideas, daily routines, and gentle tracking tips for a peaceful, joyful month. Free step-by-step guide from ReadyKit.",
+   "date": "Fri, 01 Jan 2027 16:54:37 +0000"
+  },
+  {
+   "title": "Scorpion Man: Oath of the Desert",
+   "link": "https://www.mydailytwist.com/games/scorpion-man/?play=1",
+   "img": "https://readykitshop.com/pins/feed/20270101-0-scorpion-man-oath-of-the-desert.jpg",
+   "desc": "Five chapters of sword fights, wild animals and a giant scorpion, told like a film. Free browser game: play instantly on phone or PC, no download, no sign-up.",
+   "date": "Fri, 01 Jan 2027 16:55:37 +0000"
+  },
   {
    "title": "50/30/20 Budget Rule Explained with Real Examples",
    "link": "https://readykitshop.com/50-30-20-budget-rule-explained-with-real-examples.html",
@@ -542,41 +582,6 @@
    "img": "https://readykitshop.com/pins/feed/20261222-1-odd-one-out.jpg",
    "desc": "Spot the one that is different before the time runs out. Free browser game: play instantly on phone or PC, no download, no sign-up.",
    "date": "Tue, 22 Dec 2026 21:11:26 +0000"
-  },
-  {
-   "title": "Who Did It? Mystery Files",
-   "link": "https://playgama.ai/play/g4m656szumfubv",
-   "img": "https://readykitshop.com/pins/feed/20261222-0-who-did-it-mystery-files.jpg",
-   "desc": "Search 3D crime scenes, question the suspects and name the culprit. 3 cases to solve. Free browser game: play instantly on phone or PC, no download, no sign-up.",
-   "date": "Tue, 22 Dec 2026 21:12:26 +0000"
-  },
-  {
-   "title": "How to Manage Inventory for a Small Online Shop",
-   "link": "https://readykitshop.com/how-to-manage-inventory-for-a-small-online-shop.html",
-   "img": "https://readykitshop.com/pins/feed/20261222-4-how-to-manage-inventory-for-a-small-onli.jpg",
-   "desc": "Learn how to manage inventory for a small online shop step-by-step. Set reorder points, organize stock, track sales, and avoid stockouts with ease. Free step-by-step guide from ReadyKit.",
-   "date": "Tue, 22 Dec 2026 16:06:19 +0000"
-  },
-  {
-   "title": "Find the Odd One Out: 100 Picture Puzzles",
-   "link": "https://readykitshop.com/find-the-odd-one-out-printable-puzzles-kids.html",
-   "img": "https://readykitshop.com/pins/feed/20261222-3-find-the-odd-one-out-100-picture-puzzles.jpg",
-   "desc": "100 colorful spot-the-odd-one puzzles, Easy to Expert, with answer key. Instant download, print at home in US Letter or A4.",
-   "date": "Tue, 22 Dec 2026 16:07:19 +0000"
-  },
-  {
-   "title": "Math Practice: 50 Worksheets",
-   "link": "https://readykitshop.com/math-worksheets-printable-kids-50.html",
-   "img": "https://readykitshop.com/pins/feed/20261222-2-math-practice-50-worksheets.jpg",
-   "desc": "1,000 addition, subtraction and times-table problems with answers. Instant download, print at home in US Letter or A4.",
-   "date": "Tue, 22 Dec 2026 16:08:19 +0000"
-  },
-  {
-   "title": "Amazing Mazes: 60 Printable Mazes",
-   "link": "https://readykitshop.com/printable-mazes-for-kids-60.html",
-   "img": "https://readykitshop.com/pins/feed/20261222-1-amazing-mazes-60-printable-mazes.jpg",
-   "desc": "60 mazes with cute animal start and goal, solutions included. Instant download, print at home in US Letter or A4.",
-   "date": "Tue, 22 Dec 2026 16:09:19 +0000"
   }
  ]
 }
